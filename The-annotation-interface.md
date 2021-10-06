@@ -1,6 +1,6 @@
 Once you have selected something on the map that you want to annotate, Recogito shows a simple pop-up annotation interface. You can use it to enrich your annotation, and make the data more useful. There are a few options on the interface, from top to bottom.
 
-* Categories. There are three categories you can select, to better define your annotation: 
+* Categories. There are three categories you can select, to better define your annotation:  <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/categories2.jpg" alt="annotation interface in Recogito" align="right" height="250">
   * Entity. Entities are representations of natural, built or administrative features that reproduce some of the characteristics of the real life element they represent. For example the outline of a building, or the course of a river. 
   * Label. Labels are alphanumeric elements that appear on the map, like place names, or altitudes of mountains. 
   * Symbol. Symbols are arbitrary representations of natural, built or administrative features, like geometric shapes or particular colours. Some symbol rely on established cultural conventions to be understood (like the use of the colour blue for water), others need to be accompanied by a legend.
