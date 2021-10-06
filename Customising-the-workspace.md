@@ -1,0 +1,3 @@
+<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/09d2bb5aef098547fd7b7bb49be98da8-column-config.png" alt="Customisation options in Recogito" align="left" height="300">You can personalise your Recogito workspace creating folders, switching from list to grid view, adding description, selecting and arranging the fields that are more relevant for you. 
+
+Most of these options can be accessed by clicking on the three dots icon on the top right area. A more in dept guide to customising the workspace can be found at https://recogito.uksouth.cloudapp.azure.com/help/workspace
