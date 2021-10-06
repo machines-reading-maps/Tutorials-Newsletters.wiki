@@ -1,0 +1,4 @@
+Take some time to think about what you want to annotate on the map: it is impossible to annotate everything. You can use Recogito as an exploratory tool initially, but, in our experience,  better results are produced when the annotation is guided by a research question, and is aiming to highlight a particular kind of information (like how many consecrated buildings there are in a city, and to what religion and denomination they belong, which are the areas better lit by public illumination, what are the kind of businesses that appear more often near railway stations, and so on).
+
+## More info 
+If you are working as part of a team, you may want to discuss the guidelines for annotation beforehand, and agree on the meaning of the different categories and the way in which the labels are written.
