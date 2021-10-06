@@ -5,14 +5,14 @@ You create your manual annotations in document view. When you double click on a 
 
 * Zoom in and out buttons. You can also zoom using your trackpad, mouse wheel, or touch screen.<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/minusplus.jpg" alt="zoom buttons on Recogito" align="right" height="30">
 
-* Full screen button: to enable and disable full screen. <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/fullscreen.jpg" alt="zoom buttons on Recogito" align="right" height="30">
+* Full screen button: to enable and disable full screen. <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/fullscreen.jpg" alt="Full scree button on Recogito" align="right" height="30">
 
-* Home button: to go back to overview mode. <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/homebutton.jpg" alt="zoom buttons on Recogito" align="right" height="30">
+* Home button: to go back to overview mode. <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/homebutton.jpg" alt="Home button on Recogito" align="right" height="30">
 
 
 ### In the top right area:
 
-Drawing tools (from top to bottom)
+ <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Uploading-a-map/_edit" alt="drawing tools on Recogito" align="right" height="400">Drawing tools (from top to bottom)
 * Rectangle. This tool produces boxes with rectangular shape and fixed orientation. Click anywhere on the map to start drawing, and then drag the pointer to create the rectangle. 
 * Polygon. This tool produces boxes of any polygonal shape, and any orientation. Click anywhere on the map to start drawing, and drag the pointer to the following point in your polygon. Then click on each point of interest. To complete the polygon, double click on the first point.  
 * Circle. Click anywhere on the circumference of the circular feature you want to annotate, and drag the pointer towards the centre of the circle until the annotation fits the area you wanted to highlight.  
