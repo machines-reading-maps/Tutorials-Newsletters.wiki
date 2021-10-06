@@ -3,13 +3,13 @@ You create your manual annotations in document view. When you double click on a 
 **In the top left corner:**
 
 
-* Zoom in and out buttons. You can also zoom using your trackpad, mouse wheel, or touch screen.
+* Zoom in and out buttons. You can also zoom using your trackpad, mouse wheel, or touch screen.<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/minusplus.jpg" alt="zoom buttons on Recogito" align="right" height="50">
 
 * Full screen button: to enable and disable full screen. 
 
 * Home button: to go back to overview mode. 
 
-<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/minusplus.jpg" alt="zoom buttons on Recogito" align="right" height="50">
+
 <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/fullscreen.jpg" alt="zoom buttons on Recogito" align="right" height="50">
 <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/homebutton.jpg" alt="zoom buttons on Recogito" align="right" height="50">
 
