@@ -11,13 +11,14 @@ You create your manual annotations in document view. When you double click on a 
 
 
 **In the top right area:**
+
 Drawing tools (from top to bottom)
-Rectangle. This tool produces boxes with rectangular shape and fixed orientation. Click anywhere on the map to start drawing, and then drag the pointer to create the rectangle. 
-Polygon. This tool produces boxes of any polygonal shape, and any orientation. Click anywhere on the map to start drawing, and drag the pointer to the following point in your polygon. Then click on each point of interest. To complete the polygon, double click on the first point.  
-Circle. Click anywhere on the circumference of the circular feature you want to annotate, and drag the pointer towards the centre of the circle until the annotation fits the area you wanted to highlight.  
-Ellipse. Click on one of the two most external points of the ellipse, and drag the pointer until the annotation overlaps the area you wanted to select. Your movement will also change how elongated the ellipse will be. 
-Free hand. Click and drag the pointer to draw any shape, including open lines. When you release the button, Recogito will consider your annotation complete. 
-Tilted Box. This tool produces rectangular boxes with any orientation. To create a tilted box, click on the bottom left corner of the space you want to annotate, and drag the pointer to the bottom right corner. Then drag the pointer up until the area of interest is encased in the annotation.
+* Rectangle. This tool produces boxes with rectangular shape and fixed orientation. Click anywhere on the map to start drawing, and then drag the pointer to create the rectangle. 
+* Polygon. This tool produces boxes of any polygonal shape, and any orientation. Click anywhere on the map to start drawing, and drag the pointer to the following point in your polygon. Then click on each point of interest. To complete the polygon, double click on the first point.  
+* Circle. Click anywhere on the circumference of the circular feature you want to annotate, and drag the pointer towards the centre of the circle until the annotation fits the area you wanted to highlight.  
+* Ellipse. Click on one of the two most external points of the ellipse, and drag the pointer until the annotation overlaps the area you wanted to select. Your movement will also change how elongated the ellipse will be. 
+* Free hand. Click and drag the pointer to draw any shape, including open lines. When you release the button, Recogito will consider your annotation complete. 
+* Tilted Box. This tool produces rectangular boxes with any orientation. To create a tilted box, click on the bottom left corner of the space you want to annotate, and drag the pointer to the bottom right corner. Then drag the pointer up until the area of interest is encased in the annotation.
 
 **In the bottom left corner:**
 Image coordinates: this widget tells you at any point the x,y coordinates of your pointer in the image you are annotating
