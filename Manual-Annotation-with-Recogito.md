@@ -6,7 +6,7 @@ The tutorial will highlight basic information in the main section, but will also
 This tutorial will focus on creating annotations manually from scratch. If you want to know more about how to generate annotations automatically, and then edit and enrich them, please read the section [Automatic Annotation with mapKurator](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Automatic-annotation-with-mapKurator)
 
 * [Creating an account](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Creating-an-account)
-* Uploading a map
+* [Uploading a map](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Uploading-a-map)
 * Customising the workspace
 * Editing Metadata
 * Planning your annotation
