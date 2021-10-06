@@ -26,3 +26,7 @@ Annotations will show with different colours according to their category: red fo
 * You don’t have to select a category to create an annotation. Categories are only meant to make certain kinds of analysis and visualisation easier, but are not a necessary step. Uncategorised annotations are perfectly valid.
 
 * One annotation can belong to more than one category, you will see them both selected in the annotation pop-up.
+
+* Recogito’s tags “memory” lasts across annotating sessions. So, if you come back to continue your annotation after a few days, Recogito will still suggest tags that you have used before as an option while you type. This memory is file specific, and will not extend to other documents you may wish to annotate.
+
+* Annotations can only be part of a single group. If you see a compelling case for enabling an annotation to be part of more than one group, we would love to hear more about it.
