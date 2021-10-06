@@ -21,10 +21,10 @@ You create your manual annotations in document view. When you double click on a 
 * Tilted Box. This tool produces rectangular boxes with any orientation. To create a tilted box, click on the bottom left corner of the space you want to annotate, and drag the pointer to the bottom right corner. Then drag the pointer up until the area of interest is encased in the annotation.
 
 ### In the bottom left corner:
-<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/xy.jpg" alt="xy image coordinates on Recogito" align="left" height="150">Image coordinates: this widget tells you at any point the x,y coordinates of your pointer in the image you are annotating
+<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/xy.jpg" alt="xy image coordinates on Recogito" align="left" height="100">Image coordinates: this widget tells you at any point the x,y coordinates of your pointer in the image you are annotating
 
 ### In the bottom right corner
-mapKurator: this is the button to launch mapKurator and perform automatic annotations of a digitised map. This is a shortcut specifically for images imported as WMTS. To launch mapKurator fro uploaded images or for IIIF manifests, go to the file options and launch mapKurator from the menu. If you want to know more about how to use mapKurator, please read the tutorial Automatic annotation with mapKurator.
+<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/mapKurator.jpg" alt="mapKurator button on Recogito" align="right" height="100">mapKurator: this is the button to launch mapKurator and perform automatic annotations of a digitised map. This is a shortcut specifically for images imported as WMTS. To launch mapKurator fro uploaded images or for IIIF manifests, go to the file options and launch mapKurator from the menu. If you want to know more about how to use mapKurator, please read the tutorial Automatic annotation with mapKurator.
 
 ## More info:
 * If you are not happy with the placement of the annotation you can click on it, and then move it somewhere else on the image space. If you are not happy with its shape, you can select the annotation and then click on any of the active points to modify the area selected. Or you can delete the annotation, and do it again.
