@@ -1,10 +1,10 @@
 Once you have selected something on the map that you want to annotate, Recogito shows a simple pop-up annotation interface. You can use it to enrich your annotation, and make the data more useful. There are a few options on the interface, from top to bottom.
 
 * Categories. There are three categories you can select, to better define your annotation: 
-** Entity. Entities are representations of natural, built or administrative features that reproduce some of the characteristics of the real life element they represent. For example the outline of a building, or the course of a river. 
-** Label. Labels are alphanumeric elements that appear on the map, like place names, or altitudes of mountains. 
-** Symbol. Symbols are arbitrary representations of natural, built or administrative features, like geometric shapes or particular colours. Some symbol rely on established cultural conventions to be understood (like the use of the colour blue for water), others need to be accompanied by a legend.
-Annotations will show with different colours according to their category: red for entity, blue for label, and green for symbol. Both uncategorised and multi-categories annotations will show in black.
+> Entity. Entities are representations of natural, built or administrative features that reproduce some of the characteristics of the real life element they represent. For example the outline of a building, or the course of a river. 
+> Label. Labels are alphanumeric elements that appear on the map, like place names, or altitudes of mountains. 
+> Symbol. Symbols are arbitrary representations of natural, built or administrative features, like geometric shapes or particular colours. Some symbol rely on established cultural conventions to be understood (like the use of the colour blue for water), others need to be accompanied by a legend.
+> Annotations will show with different colours according to their category: red for entity, blue for label, and green for symbol. Both uncategorised and multi-categories annotations will show in black.
 
 
 * Transcription. This field is to transcribe text that appears on maps. You are free to use Recogito in the way that is most suited to your research, but we recommend to use “transcription” only for annotations in the category “label”. This helps distinguish between text that is transcribed from the map exactly as it can be observed, and text added by the annotator as a complement. 
