@@ -1,8 +1,8 @@
 You create your manual annotations in document view. When you double click on a document in your workspace you see it in document view by default. You can always come back this view by clicking on the notebook and pencil icon in the main toolbar. In document view, you have access to a small number of tools, to create and manage annotations.
 
 **In the top left corner:**
-<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/minusplus.jpg" alt="zoom buttons on Recogito" align="left" height="50">
-* Zoom in and out buttons. You can also zoom using your trackpad, mouse wheel, or touch screen.
+
+<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/minusplus.jpg" alt="zoom buttons on Recogito" align="left" height="50">* Zoom in and out buttons. You can also zoom using your trackpad, mouse wheel, or touch screen.
 * Full screen button: to enable and disable full screen. 
 * Home button: to go back to overview mode. 
 
