@@ -3,5 +3,5 @@ to the Machines Reading Maps Tutorials and Wikis! We have developed digital tool
 
 # Tutorials
 
-Manual annotation with Recogito
-Automatic annotation with mapKurator
+* Manual annotation with Recogito
+* Automatic annotation with mapKurator
