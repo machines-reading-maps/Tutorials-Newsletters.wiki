@@ -8,7 +8,7 @@ This tutorial will focus on creating annotations manually from scratch. If you w
 * [Creating an account](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Creating-an-account)
 * [Uploading a map](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Uploading-a-map)
 * [Customising the workspace](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Customising-the-workspace)
-* Editing Metadata
+* [Editing Metadata](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Editing-Metadata)
 * Planning your annotation
 * Set the annotation preferences
 * Document view and annotation tools
