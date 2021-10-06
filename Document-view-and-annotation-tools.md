@@ -1,6 +1,6 @@
 You create your manual annotations in document view. When you double click on a document in your workspace you see it in document view by default. You can always come back this view by clicking on the notebook and pencil icon in the main toolbar. In document view, you have access to a small number of tools, to create and manage annotations.
 
-**In the top left corner:**
+### In the top left corner:
 
 
 * Zoom in and out buttons. You can also zoom using your trackpad, mouse wheel, or touch screen.<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/minusplus.jpg" alt="zoom buttons on Recogito" align="right" height="30">
@@ -10,7 +10,7 @@ You create your manual annotations in document view. When you double click on a 
 * Home button: to go back to overview mode. <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/homebutton.jpg" alt="zoom buttons on Recogito" align="right" height="30">
 
 
-**In the top right area:**
+### In the top right area:
 
 Drawing tools (from top to bottom)
 * Rectangle. This tool produces boxes with rectangular shape and fixed orientation. Click anywhere on the map to start drawing, and then drag the pointer to create the rectangle. 
@@ -20,13 +20,13 @@ Drawing tools (from top to bottom)
 * Free hand. Click and drag the pointer to draw any shape, including open lines. When you release the button, Recogito will consider your annotation complete. 
 * Tilted Box. This tool produces rectangular boxes with any orientation. To create a tilted box, click on the bottom left corner of the space you want to annotate, and drag the pointer to the bottom right corner. Then drag the pointer up until the area of interest is encased in the annotation.
 
-**In the bottom left corner:**
+### In the bottom left corner:
 Image coordinates: this widget tells you at any point the x,y coordinates of your pointer in the image you are annotating
 
-In the bottom right corner
+### In the bottom right corner
 mapKurator: this is the button to launch mapKurator, the machine learning tool to automatically detect text labels on maps and link them to OSM nodes. We will say more about how to use mapKurator in the following paragraphs.
 
-More info:
-If you are not happy with the placement of the annotation you can click on it, and then move it somewhere else on the image space. If you are not happy with its shape, you can select the annotation and then click on any of the active points to modify the area selected. Or you can delete the annotation, and do it again.
+## More info:
+* If you are not happy with the placement of the annotation you can click on it, and then move it somewhere else on the image space. If you are not happy with its shape, you can select the annotation and then click on any of the active points to modify the area selected. Or you can delete the annotation, and do it again.
 
-There is not, currently, a tool for point annotation. While we work to make it available in the next weeks, you can use some of the other tools in a slightly creative way, like drawing a very small circle or a very short free-hand line.
+* There is not, currently, a tool for point annotation. While we work to make it available in the next weeks, you can use some of the other tools in a slightly creative way, like drawing a very small circle or a very short free-hand line.
