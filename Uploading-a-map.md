@@ -11,7 +11,7 @@ For the maps made available by the National Library of Scotland, for example, th
 <p/>
 
 
-<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/ImageUploadIIIF.jpg" alt="WMTS import in Recogito" align="left" height="100">3. WMTS. From the “New” button, select the option “WMTS Map Service”, and paste in the popup the corresponding XML file. These files are not always very easy to find, you may want to get in touch with the curators of the digital collection you want to annotate to find out more. 
+<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/ImageUploadIIIF.jpg" alt="WMTS import in Recogito" align="left" height="200">3. WMTS. From the “New” button, select the option “WMTS Map Service”, and paste in the popup the corresponding XML file. These files are not always very easy to find, you may want to get in touch with the curators of the digital collection you want to annotate to find out more. 
 
 ## More info 
 Images uploaded via IIIF or WMTS won’t use any of your assigned storage space, so could annotate literally countless of them!
