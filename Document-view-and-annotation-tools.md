@@ -12,7 +12,7 @@ You create your manual annotations in document view. When you double click on a 
 
 ### In the top right area:
 
- <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Uploading-a-map/_edit" alt="drawing tools on Recogito" align="right" height="400">Drawing tools (from top to bottom)
+ <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/drawing_tools.jpg" alt="drawing tools on Recogito" align="right" height="400">Drawing tools (from top to bottom)
 * Rectangle. This tool produces boxes with rectangular shape and fixed orientation. Click anywhere on the map to start drawing, and then drag the pointer to create the rectangle. 
 * Polygon. This tool produces boxes of any polygonal shape, and any orientation. Click anywhere on the map to start drawing, and drag the pointer to the following point in your polygon. Then click on each point of interest. To complete the polygon, double click on the first point.  
 * Circle. Click anywhere on the circumference of the circular feature you want to annotate, and drag the pointer towards the centre of the circle until the annotation fits the area you wanted to highlight.  
