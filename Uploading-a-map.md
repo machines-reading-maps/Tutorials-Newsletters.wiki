@@ -6,12 +6,11 @@ Choose the digital map you want to annotate, and upload it to your account. Ther
 
 For the maps made available by the National Library of Scotland, for example, the manifest can be found clicking on the tab at the bottom of the image labelled “Show IIIF”.
 
-
-
-
-<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/IIIF_NLS.png" alt="IIIF options on a digital map on the National Library of Scotland website" align="centre" height="350">
-
+<p align="center">
+<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/IIIF_NLS.png" width="600"/>
+<p/>
 
 3. WMTS. From the “New” button, select the option “WMTS Map Service”, and paste in the popup the corresponding XML file. These files are not always very easy to find, you may want to get in touch with the curators of the digital collection you want to annotate to find out more. 
 
-More info: Images uploaded via IIIF or WMTS won’t use any of your assigned storage space, so could annotate literally countless of them!
+## More info 
+Images uploaded via IIIF or WMTS won’t use any of your assigned storage space, so could annotate literally countless of them!
