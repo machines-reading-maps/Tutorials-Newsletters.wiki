@@ -1,6 +1,6 @@
 Recogito enables both simultaneous and asynchronous collaboration, allowing multiple users to annotate the same document(s). Permissions can be accessed and managed from the icon on the bar above the document. 
 
-<img src="https://github.com/pelagios/pelagios.github.io/blob/main/TutorialImages/Tutorial52.png" align="right" width="500"/>The owner of the document can choose among a number of sharing options:
+<img src="https://github.com/pelagios/pelagios.github.io/blob/main/TutorialImages/Tutorial52.png" align="right" width="550"/>The owner of the document can choose among a number of sharing options:
 
 **Public Access**
 * Off: by default, all documents uploaded in Recogito are private. This means that you can annotate any kind of documents, regardless of their copyright status, as long as they remain visible to you only.
