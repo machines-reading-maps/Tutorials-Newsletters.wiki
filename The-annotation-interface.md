@@ -9,7 +9,17 @@ Annotations will show with different colours according to their category: red fo
 
 
 * Transcription. This field is to transcribe text that appears on maps. You are free to use Recogito in the way that is most suited to your research, but we recommend to use “transcription” only for annotations in the category “label”. This helps distinguish between text that is transcribed from the map exactly as it can be observed, and text added by the annotator as a complement. 
+
+<p align="center">
+<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/transcriptions3.jpg" width="700"/>
+<p/>
+
 * Comments. This is a free text field where you can add any kind of extra information. As Recogito is a collaborative environment, different users can also comment on each other’s annotations. 
+
+<p align="center">
+<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/comments2.jpg" width="700"/>
+<p/>
+
 * Tags. To create tags just type in the tag field, and then press the “enter” key to confirm. If you see the tag encased in a rectangle, then you have successfully added a tag to your annotation. If you have uploaded a vocabulary in the annotation preferences [link], Recogito will autocomplete while you are typing, suggesting the labels that appear in the uploaded list. Recogito also remembers tags for each document, so if you have used a tag before, Recogito will suggest it as an option while you are typing, even if that tag does not appear in any vocabulary you may have uploaded in the annotation preferences. To accept the suggestion, just press the “enter” key. There is no limit to the number of tags you can add.
 
 ### More info
