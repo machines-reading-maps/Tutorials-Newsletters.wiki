@@ -24,9 +24,10 @@ You create your manual annotations in document view. When you double click on a 
 <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/xy.jpg" alt="xy image coordinates on Recogito" align="left" height="100">Image coordinates: this widget tells you at any point the x,y coordinates of your pointer in the image you are annotating
 
 ### In the bottom right corner
-<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/mapKurator.jpg" alt="mapKurator button on Recogito" align="right" height="100">mapKurator: this is the button to launch mapKurator and perform automatic annotations of a digitised map. This is a shortcut specifically for images imported as WMTS. To launch mapKurator fro uploaded images or for IIIF manifests, go to the file options and launch mapKurator from the menu. If you want to know more about how to use mapKurator, please read the tutorial Automatic annotation with mapKurator.
+<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/mapKurator.jpg" alt="mapKurator button on Recogito" align="right" height="100">mapKurator: If you want to know more about how to use mapKurator, please read the tutorial [Automatic annotation with mapKurator](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Automatic-annotation-with-mapKurator/_edit).
 
 ## More info:
 * If you are not happy with the placement of the annotation you can click on it, and then move it somewhere else on the image space. If you are not happy with its shape, you can select the annotation and then click on any of the active points to modify the area selected. Or you can delete the annotation, and do it again.
+Annotation created with mapKurator should not be moved. Currently, if you try reposition one of the automatically generated annotations, it will disappear as soon as you close the annotation pop-up.
 
 * There is not, currently, a tool for point annotation. While we work to make it available in the next weeks, you can use some of the other tools in a slightly creative way, like drawing a very small circle or a very short free-hand line.
