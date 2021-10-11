@@ -4,4 +4,4 @@ to the Machines Reading Maps Tutorials and Wikis! We have developed digital tool
 # Tutorials
 
 * [Manual annotation with Recogito](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Manual-Annotation-with-Recogito)
-* Automatic annotation with mapKurator
+* [Automatic annotation with mapKurator](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Automatic-annotation-with-mapKurator)
