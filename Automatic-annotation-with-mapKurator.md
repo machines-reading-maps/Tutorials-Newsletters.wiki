@@ -9,10 +9,10 @@ In this instance, mapKurator is not using the user input to “learn” how to r
 * [Uploading a map](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Uploading-a-map) 
 * [Choosing the right map for automatic recognition](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Choosing-the-right-map-for-automatic-recognition)
 * [Customising the workspace](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Customising-the-workspace)
-* [Editing Metadata](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Editing-Metadata)
-* Launching mapKurator
-* Planning your annotation
 * Set the annotation preferences(optional)
+* [Editing Metadata](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Editing-Metadata)
+* [Launching mapKurator](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Launching-mapKurator)
+* Refining the automatic annotations
 * Document view and annotation tools
 * The annotation interface
 * Geotagging
