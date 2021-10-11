@@ -12,8 +12,8 @@ In this instance, mapKurator is not using the user input to “learn” how to r
 * [Set the annotation preferences(optional)](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Optional:-Set-the-annotation-preferences)
 * [Editing Metadata](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Editing-Metadata)
 * [Launching mapKurator](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Launching-mapKurator)
-* Refining the automatic annotations
-* Document view and annotation tools
+* [Editing automatic annotations]
+* [Document view and annotation tools](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Document-view-and-annotation-tools)
 * The annotation interface
 * Geotagging
 * Map view and visualisation tools
