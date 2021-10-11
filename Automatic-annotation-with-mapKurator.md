@@ -18,4 +18,4 @@ In this instance, mapKurator is not using the user input to “learn” how to r
 * [Geotagging](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Geotagging)
 * Map view and visualisation tools
 * [Sharing and Permissions](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Sharing-and-Permissions)
-* Deleting Annotations
+* [Deleting Annotations](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Deleting-annotations)
