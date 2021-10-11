@@ -13,7 +13,7 @@ This tutorial will focus on creating annotations manually from scratch. If you w
 * [Set the annotation preferences(optional)](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Optional:-Set-the-annotation-preferences)
 * [Document view and annotation tools](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Document-view-and-annotation-tools)
 * [The annotation interface](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/The-annotation-interface)
-* [Geotagging](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/_new)
+* [Geotagging](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Geotagging)
 * Map view and visualisation tools
 * [Sharing and Permissions](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Sharing-and-Permissions)
 * [Deleting Annotations](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Deleting-annotations)
