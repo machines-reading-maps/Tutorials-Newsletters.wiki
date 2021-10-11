@@ -4,4 +4,4 @@
 * To delete all annotations in a document: from the Document settings, select the option “Delete” on the left menu. Then confirm.
 * To delete a document from your workspace: select the document in the workspace, then click “options” in the top right corner and choose “delete”.
 
-Deletions cannot be reversed.
+Please, remember that deletions cannot be reversed.
