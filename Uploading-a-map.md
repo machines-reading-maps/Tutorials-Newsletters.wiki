@@ -18,4 +18,6 @@ These files are not always very easy to find, you may want to get in touch with 
 
 
 ## More info 
-Images uploaded via IIIF or WMTS won’t use any of your assigned storage space, so could annotate literally countless of them!
+* Images uploaded via IIIF or WMTS won’t use any of your assigned storage space, so could annotate literally countless of them!
+
+* When multiple image files are uploaded at the same time, they become a bundle. They can be annotated individually, but the annotations are visualised as a whole in the map view, enabling interesting comparisons.
