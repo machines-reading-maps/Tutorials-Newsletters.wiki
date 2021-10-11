@@ -1,0 +1,5 @@
+There are two ways to launch mapKurator on this platform, according to the type of image you are planning to annotate.
+For images uploaded from file, and via IIIF manifests
+Select the file from your work space clicking on it once. Then click on the “Options” blue button on the top right corner. From the drop down menu select the option “mapKurator”. This will start the mapKurator algorithm on the image. Large images may require a long time to be fully processed. When the process is complete, you will see a popup message, informing you that your document is now ready to be checked.
+
+Double click the file to access the image in document view, and you can now look at the automatic annotations. 
