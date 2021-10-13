@@ -20,7 +20,13 @@ Annotations will show with different colours according to their category: red fo
 <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/comments2.jpg" width="700"/>
 <p/>
 
-* Tags. To create tags just type in the tag field, and then press the “enter” key to confirm. If you see the tag encased in a rectangle, then you have successfully added a tag to your annotation. If you have uploaded a vocabulary in the [annotation preferences](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Optional:-Set-the-annotation-preferences), Recogito will autocomplete while you are typing, suggesting the labels that appear in the uploaded list. Recogito also remembers tags for each document, so if you have used a tag before, Recogito will suggest it as an option while you are typing, even if that tag does not appear in any vocabulary you may have uploaded in the annotation preferences. To accept the suggestion, just press the “enter” key. There is no limit to the number of tags you can add.
+* Tags. To create tags just type in the tag field, and then press the “enter” key to confirm. If you see the tag encased in a rectangle, then you have successfully added a tag to your annotation. 
+
+<p align="center">
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/lauraTag2.jpg" width="600"/>
+<p/>
+
+If you have uploaded a vocabulary in the [annotation preferences](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Optional:-Set-the-annotation-preferences), Recogito will autocomplete while you are typing, suggesting the labels that appear in the uploaded list. Recogito also remembers tags for each document, so if you have used a tag before, Recogito will suggest it as an option while you are typing, even if that tag does not appear in any vocabulary you may have uploaded in the annotation preferences. To accept the suggestion, just press the “enter” key. There is no limit to the number of tags you can add.
 
 ### More info
 * You don’t have to select a category to create an annotation. Categories are only meant to make certain kinds of analysis and visualisation easier, but are not a necessary step. Uncategorised annotations are perfectly valid.
