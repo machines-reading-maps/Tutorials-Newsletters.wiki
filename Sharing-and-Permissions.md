@@ -1,10 +1,10 @@
-Recogito enables both simultaneous and asynchronous collaboration, allowing multiple users to annotate the same document(s). Permissions can be accessed and managed from the icon on the bar above the document. 
+Recogito enables both simultaneous and asynchronous collaboration, allowing multiple users to annotate the same document(s). Permissions can be accessed and managed from the last icon in the main toolbar. 
 
 <img src="https://github.com/pelagios/pelagios.github.io/blob/main/TutorialImages/Tutorial52.png" align="right" width="550"/>The owner of the document can choose among a number of sharing options:
 
 **Public Access**
 * Off: by default, all documents uploaded in Recogito are private. This means that you can annotate any kind of documents, regardless of their copyright status, as long as they remain visible to you only.
-* Anyone on the web: by checking this option, you will make the uploaded document, its annotations and visualisations potentially visible to anyone on the web. They will be indicised by Google and other search engines, and show up in external users’ queries. The document will also appear on, and be available from, your Recogito user’s page. However, you can still regulate access to your document through the access options in the drop down menu. Please note: this sharing option is ONLY available for documents with a suitable copyright status. If you want to enable it, you have to go to the metadata section and enter the appropriate information.
+* Anyone on the web: by checking this option, you will make the uploaded document, its annotations and visualisations potentially visible to anyone on the web. They will be indicised by Google and other search engines, and show up in external users’ queries. The document will also appear on, and be available from, your Recogito user’s page. However, you can still regulate access to your document through the options in the drop down menu. Please note: this sharing option is ONLY available for documents with a suitable copyright status. If you want to enable it, you have to go to the metadata section and enter the appropriate information.
 * Anyone with the link: by selecting this option, you will create a shareable direct link to the document and its annotations. Only people with the link will be able to see and access the document, and you can choose the level of privileges to enable by using the "Access Options" menu (see below). You can change your Access Options at any time. 
 
 **Access Options**
@@ -22,3 +22,6 @@ If you want to share your document with only a small number of Recogito users, y
 * Admin: to manage the document, and invite other users to contribute.
 
 After you share your document with other Recogito users, they will find it in the “Shared with me” section of their “My Documents” area.
+
+**Duplicating Shared Documents**
+If another user has shared a document with you, via a link or adding you as a collaborator, that document will appear in your workspace. You can now click on it 
