@@ -24,4 +24,6 @@ If you want to share your document with only a small number of Recogito users, y
 After you share your document with other Recogito users, they will find it in the “Shared with me” section of their “My Documents” area.
 
 **Duplicating Shared Documents**
-If another user has shared a document with you, via a link or adding you as a collaborator, that document will appear in your workspace. You can now click on it 
+
+
+If another user has shared a document with you, via a link or adding you as a collaborator, that document will appear in your workspace. You can now click on it, and annotate the document collaboratively with all the other users who have access to it. All your edits will appear together, on the same document. If the owner has allowed it, all users will be able to also comment and add tags on existing annotations. However, in some contexts users may prefer to make your own copy of the document that has been shared with you. In this case, go to your workspace, select the shared document, and click on the "options" button. From the drop-down menu, choose "duplicate". This will create a copy of the document, with all its annotations up to that moment. The copy is completely independent from its original. Any changes you make to the copy will not be reflected in the source documents. The copy is not shared with all the users who had access to the original document, and you can set up completely different privileges.
