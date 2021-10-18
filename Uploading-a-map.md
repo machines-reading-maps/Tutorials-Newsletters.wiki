@@ -16,6 +16,8 @@ For the maps made available by the National Library of Scotland, for example, th
 
 These files are not always very easy to find, you may want to get in touch with the curators of the digital collection you want to annotate to find out more. 
 
+You can also access and annotate documents if another user has shared them with you, inviting you through your username or simply sharing a link anyone can click on. You can work on these documents collaboratively, or fork them [creating your own local copy](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Sharing-and-Permissions).
+
 
 ## More info 
 * Images uploaded via IIIF or WMTS won’t use any of your assigned storage space, so could annotate literally countless of them!
