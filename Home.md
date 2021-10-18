@@ -9,5 +9,9 @@ The wiki will highlight basic information in the main section, but will also off
 # Tutorials
 This version of Recogito enables two types of annotation: manual and automatic. The two approaches are complementary and can be used as stand alone or in combination. If you are interested in manual annotation only, you can read the tutorial Manual annotation with Recogito. If you want to perform a preliminary automatic annotation and then verify and enrich it manually, you can read the tutorial Automatic annotation with mapKurator and Recogito.
 
+<p align="center">
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/graph.jpg" width="500"/>
+<p/>
+
 * [Manual annotation with Recogito](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Manual-Annotation-with-Recogito)
 * [Automatic annotation with mapKurator and Recogito](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Automatic-annotation-with-mapKurator)
