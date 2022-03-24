@@ -20,6 +20,6 @@ You can also access and annotate documents if another user has shared them with 
 
 
 ## More info 
-* Images uploaded via IIIF or WMTS won’t use any of your assigned storage space, so could annotate literally countless of them!
+* Images uploaded via IIIF or WMTS won’t use any of your assigned storage space, so you could annotate literally countless of them!
 
 * When multiple image files are uploaded at the same time, they become a bundle. They can be annotated individually, but the annotations are visualised as a whole in the [map view](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Map-view-and-visualisation-tools), enabling interesting comparisons.
