@@ -37,7 +37,8 @@ Colour by: By default, you see the annotation in your documents colour-coded by 
 <https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/ColourByCat.jpg" width="500"/>
 <p/>
 
-Recogito offers an alternative colour-coding, by editing process, that shows how complete the annotation is. It is possible to switch seamlessly from one to the other, according to the annotator's needs and preferences. 
+Recogito offers an alternative colour-coding, by editing process, that shows how complete the annotation is. It is possible to switch seamlessly from one to the other, according to the annotator's needs and preferences.
+ 
 <p align="center">
 <https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/colourByEdP.jpg" width="500"/>
 <p/>
