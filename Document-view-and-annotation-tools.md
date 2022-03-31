@@ -19,6 +19,7 @@ You create your manual annotations in document view. When you double click on a 
 * Ellipse. Click on one of the two most external points of the ellipse, and drag the pointer until the annotation overlaps the area you wanted to select. Your movement will also change how elongated the ellipse will be. 
 * Circle. Click anywhere on the circumference of the circular feature you want to annotate, and drag the pointer towards the centre of the circle until the annotation fits the area you wanted to highlight. 
 * Point. This tool creates a point annotation, useful for very specific features and exact locations. Select the point tool and then click on any point on the map.
+ <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/polygon.gif" align="right" height="250">
 * Polygon. This tool produces boxes of any polygonal shape, and any orientation. Click anywhere on the map to start drawing, and drag the pointer to the following point in your polygon. Then click on each point of interest. To complete the polygon, double click on the first point.
 * Rectangle. This tool produces boxes with rectangular shape and fixed orientation. Click anywhere on the map to start drawing, and then drag the pointer to create the rectangle. 
   
