@@ -12,8 +12,9 @@ You create your manual annotations in document view. When you double click on a 
 
 ### In the top right area:
 
- <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/drawing_tools.jpg" alt="drawing tools on Recogito" align="left" height="450">Drawing tools (from top to bottom)
+ <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tools2022.jpg" alt="Recogito drawing tools" align="left" height="450">Drawing tools (from top to bottom)
 * Tilted Box. This tool produces rectangular boxes with any orientation. To create a tilted box, click on the bottom left corner of the space you want to annotate, and drag the pointer to the bottom right corner. Then drag the pointer up until the area of interest is encased in the annotation.
+ <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tilted.gif" align="right" height="250">
 * Free hand. Click and drag the pointer to draw any shape, including open lines. When you release the button, Recogito will consider your annotation complete. 
 * Ellipse. Click on one of the two most external points of the ellipse, and drag the pointer until the annotation overlaps the area you wanted to select. Your movement will also change how elongated the ellipse will be. 
 * Circle. Click anywhere on the circumference of the circular feature you want to annotate, and drag the pointer towards the centre of the circle until the annotation fits the area you wanted to highlight. 
