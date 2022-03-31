@@ -33,6 +33,7 @@ You create your manual annotations in document view. When you double click on a 
 
 ### In the bottom right corner
 Colour by: By default, you see the annotation in your documents colour-coded by categories. The meaning of the different categories, and their corresponding colours, is better explained in the section describing the [annotation interface](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface). 
+
 <p align="center">
 <https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/ColourByCat.jpg" width="500"/>
 <p/>
