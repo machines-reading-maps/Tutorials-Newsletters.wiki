@@ -35,3 +35,4 @@ You create your manual annotations in document view. When you double click on a 
 ## More info:
 * If you are not happy with the placement of an annotation you can click on it, and then move it somewhere else on the image space. If you want to modify its shape, you can select the annotation and then click on any of the active points to modify the area selected. You can also just delete the annotation, and do it again.
 Annotation created with mapKurator can also be moved and modified.
+* The colour-codings work with both manual- and automatically-generated annotations.
