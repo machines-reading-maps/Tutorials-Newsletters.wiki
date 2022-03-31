@@ -40,7 +40,7 @@ Colour by: By default, you see the annotation in your documents colour-coded by 
 Recogito offers an alternative colour-coding, by editing process, that shows how complete the annotation is. It is possible to switch seamlessly from one to the other, according to the annotator's needs and preferences.
  
 
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/colourByEdP.jpg" align="right" width="500">
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/colourByEdP.jpg" align="center" width="500">
 
 A more detailed description of the two visualisations can be found in the section [Map view and Visualisation Tools](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Map-view-and-visualisation-tools).
 
