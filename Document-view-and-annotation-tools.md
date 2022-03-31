@@ -32,7 +32,16 @@ You create your manual annotations in document view. When you double click on a 
 <img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/xy.jpg" alt="xy image coordinates on Recogito" align="left" height="100">Image coordinates: this widget tells you at any point the x,y coordinates of your pointer in the image you are annotating
 
 ### In the bottom right corner
-<img src="https://github.com/machines-reading-maps/Tutorials-Newletters/blob/main/TutorialsImages/mapKurator.jpg" alt="mapKurator button on Recogito" align="right" height="100">Colour by: By default, you see the annotation in your documents colour-coded by categories. The meaning of the different categories, and their corresponding colours, is better explained in the section describing the [annotation interface](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface). Recogito offers an alternative colour-coding, by editing process, that shows how complete the annotation is. It is possible to switch seamlessly from one to the other, according to the annotator's needs and preferences. A more detailed description of the two visualisations can be found in the section [Map view and Visualisation Tools](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Map-view-and-visualisation-tools).
+Colour by: By default, you see the annotation in your documents colour-coded by categories. The meaning of the different categories, and their corresponding colours, is better explained in the section describing the [annotation interface](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface). 
+<p align="center">
+<https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/ColourByCat.jpg" width="500"/>
+<p/>
+
+Recogito offers an alternative colour-coding, by editing process, that shows how complete the annotation is. It is possible to switch seamlessly from one to the other, according to the annotator's needs and preferences. 
+<p align="center">
+<https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/colourByEdP.jpg" width="500"/>
+<p/>
+A more detailed description of the two visualisations can be found in the section [Map view and Visualisation Tools](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Map-view-and-visualisation-tools).
 
 ## More info:
 * If you are not happy with the placement of an annotation you can click on it, and then move it somewhere else on the image space. If you want to modify its shape, you can select the annotation and then click on any of the active points to modify the area selected. You can also just delete the annotation, and do it again.
