@@ -22,9 +22,7 @@ Annotations will show with different colours according to their category: red fo
 
 * Tags. To create tags just type in the tag field, and then press the “enter” key to confirm. If you see the tag encased in a rectangle, then you have successfully added a tag to your annotation. 
 
-<p align="center">
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tags.jpg" width="600"/>
-<p/>
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tags.jpg" align="left" width="400"/>
 
 By default, when you start typing in the tag field, you will see a list of suggestions. These suggestions show categories of entities that are semantically related to the word you have entered into the transcription field. So, for example, if you have annotated "Temple of Minerva", the system will suggest tags related to places of worship, such as "church", "chapel", or "mosque". If you see a match, you can select the tag from the list, and press "enter".
 
