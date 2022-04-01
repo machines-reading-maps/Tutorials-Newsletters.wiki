@@ -26,13 +26,19 @@ Annotations will show with different colours according to their category: red fo
 <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/lauraTag2.jpg" width="600"/>
 <p/>
 
-If you have uploaded a vocabulary in the [annotation preferences](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Optional:-Set-the-annotation-preferences), Recogito will autocomplete while you are typing, suggesting the labels that appear in the uploaded list. Recogito also remembers tags for each document, so if you have used a tag before, Recogito will suggest it as an option while you are typing, even if that tag does not appear in any vocabulary you may have uploaded in the annotation preferences. To accept the suggestion, just press the “enter” key. There is no limit to the number of tags you can add.
+By default, when you start typing in the tag field, you will see a list of suggestions. These suggestions show categories of entities that are semantically related to the word you have entered into the transcription field. So, for example, if you have annotated "Temple of Minerva", the system will suggest tags related to places of worship, such as "church", "chapel", or "mosque". If you see a match, you can select the tag from the list, and press "enter".
+
+If you want to constrain the tags in the suggestions, you can upload your own vocabulary in the [annotation preferences](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Optional:-Set-the-annotation-preferences). Recogito will autocomplete while you are typing, suggesting only labels that appear in the uploaded list. To accept a suggestion, just press the “enter” key. There is no limit to the number of tags you can add.
+
+In any case, you can always override the suggestions, and write free text.
+
+* Gouping
 
 ### More info
 * You don’t have to select a category to create an annotation. Categories are only meant to make certain kinds of analysis and visualisation easier, but are not a necessary step. Uncategorised annotations are perfectly valid.
 
 * One annotation can belong to more than one category, you will see them both selected in the annotation pop-up.
 
-* Recogito’s tags “memory” lasts across annotating sessions. So, if you come back to continue your annotation after a few days, Recogito will still suggest tags that you have used before as an option while you type. This memory is file specific, and will not extend to other documents you may wish to annotate.
+* Tags lists are file specific, and will not extend to other documents you may wish to annotate.
 
 * Annotations can only be part of a single group. If you see a compelling case for enabling an annotation to be part of more than one group, we would love to hear more about it.
