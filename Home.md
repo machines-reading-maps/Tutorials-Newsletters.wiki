@@ -18,3 +18,5 @@ This version of Recogito enables two types of annotation: manual and automatic. 
 
 # Guidelines for Machines Reading Maps Gold Standard
 In these pages we document the process for the creation of Gold Standard (GS) data, extended to both our case-study collections: the Ordinance Survey Maps of Great Britain, and the Sanborn Maps. These guidelines work internally, as a way to reflect on the rational of the manual annotation, but can also be seen by future collaborators as a reference in the re-application of the methodology to other case studies. The suggestions detailed in this section are specific for the creation of gold standard data for the evaluation of the mapKurator algorithm. Researchers simply interested in deep annotation of few maps for their own research purposes, don't need to adhere to these guidelines.
+
+[Annotating for the Gold Standard](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Annotating-for-the-Gold-Standard)
