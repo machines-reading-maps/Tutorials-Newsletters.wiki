@@ -15,7 +15,7 @@ After selecting the annotation, click on the “add geotag” option. Based on y
 * The match is not correct, and you would like to delete it. Just click on the little bin orange icon near the map.
 
 ### Disambiguating
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/lauraChange.jpg" align="left" height="280">If you click on the “change” button in the geotagging window, you will launch the Recogito place disambiguating interface. It will show you other possible matches as both items on a list and pins on a map. You can find the best match by scrolling the list, or browsing the map. Then confirm your choice. You will be automatically redirected to your annotation, which now has a link to the place you have selected. As with any annotation, you can add tags and comments.
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/st_bartholomew.jpg" align="left" height="200">If you click on the “change” button in the geotagging window, you will launch the Recogito place disambiguating interface. It will show you other possible matches as both items on a list and pins on a map. You can find the best match by scrolling the list, or browsing the map. Then confirm your choice. You will be automatically redirected to your annotation, which now has a link to the place you have selected. As with any annotation, you can add tags and comments.
 
 If you get too many results and want to reduce the noise, try adding the name of the city in the text field. Some geographic entities have recurring names (for example a cinema called The Odeon) and will appear multiple times, but in different cities.
 
