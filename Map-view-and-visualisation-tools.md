@@ -17,7 +17,7 @@ But Recogito also has other visualisation options that may become useful with ce
 
 So, if you are interested in highlighting, for example, all religious monuments, or all places related to railway stations that have been annotated, bear in mind what is the tag that you are entering first. If you change your mind about tags order, you can always drag them around to be re-positioned.
 
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/colourBy.jpg" align="left" height="200">### Visualising by part:
+### Visualising by part:<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/colourBy.jpg" align="right" height="200">
 As mentioned in the section on [uploading images](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Uploading-a-map), when multiple files are uploaded at the same time they become bundled together in a “metadocument”. Users can annotate each file separately, but all annotations are represented together in the map view. This can enable some interesting comparisons, especially when, selecting the visualisation option “by part” is possible to assign a different colour to each provenance file. This option is currently only valid for images uploaded as files (in jpg, tiff or png format), and cannot be used for maps in IIIF or WMTS.
 
 ### Color by category
