@@ -20,7 +20,7 @@ But Recogito also has other visualisation options that may become useful with ce
 
 
 ### Visualising by part:
-As mentioned in the section on [uploading images](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Uploading-a-map), when multiple files are uploaded at the same time they become bundled together in a “metadocument”. Users can annotate each file separately, but all annotations are represented together in the map view. This can enable some interesting comparisons, especially when, selecting the visualisation option “by part” is possible to assign a different colour to each provenance file.
+As mentioned in the section on [uploading images](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Uploading-a-map), when multiple files are uploaded at the same time they become bundled together in a “metadocument”. Users can annotate each file separately, but all annotations are represented together in the map view. This can enable some interesting comparisons, especially when, selecting the visualisation option “by part” is possible to assign a different colour to each provenance file. This option is currently only valid for images uploaded as files (in jpg, tiff or png format), and cannot be used for maps in IIIF or WMTS.
 
 ### Color by category
 In the document view, the one in which you perform your annotations, the default mode shows the annotations colour-coded by category. As explained in the section about the annotation interface, users can assign categories to the annotations, and each category is associated with a colour: red for entities, blue for labels, and green for symbols. Annotations with no category or with more than one category will show in black.
