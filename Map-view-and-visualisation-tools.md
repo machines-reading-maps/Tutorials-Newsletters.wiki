@@ -2,7 +2,7 @@ If you link your annotations to locations using the geotagging feature, those an
 The default map visualisation in Recogito may help users to see more clearly where historical features in the map are now, and how their urban context has changed through the years.
 
 <p align="center">
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/mapview.jpg" width="600"/>
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/mapViewComp.jpg" width="600"/>
 <p/>
 
 
