@@ -1,6 +1,6 @@
 All annotations in Recogito, either created manually or automatically, can be associated with an identifier (URI) in a gazetteer or knowledge base. If the gazetteer entry includes geographic coordinates, then the annotation gets also linked to a location. 
 
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/geotagging_mapK.jpg" align="left" height="300">Thanks to this feature, Recogito enables users to enrich digital maps semantically, creating links to external knowledge bases (such as WikiData, or OpenStreetMap) without writing any code. 
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/strand.jpg" align="left" height="350">Thanks to this feature, Recogito enables users to enrich digital maps semantically, creating links to external knowledge bases (such as WikiData, or OpenStreetMap) without writing any code. 
 
 The knowledge bases that are currently available in this special instance of Recogito have been selected according to the specific needs of our project's case studies. We have URIs for places in the United Kingdom, the states of California and Minnesota, and the island of Cuba. [A historical gazetteer for Central and South America](https://www.hgis-indias.net/) is also available. 
 
