@@ -11,12 +11,11 @@ But Recogito also has other visualisation options that may become useful with ce
 ### Visualising by tag:
 <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/visOptions.jpg" align="right" height="80">If you have used tags to enrich your annotations, you can select this option. Annotations that share the same tag will be shown in the same colour, and a small legend with all colours and corresponding labels will appear on the left. If the annotation has more than one tag, only the first one will be considered for the purpose of this visualisation. 
 
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/colourBy.jpg" align="left" height="200">So, if you are interested in highlighting, for example, all religious monuments, or all places related to railway stations that have been annotated, bear in mind what is the tag that you are entering first. If you change your mind about tags order, you can always drag them around to be re-positioned.
-
-
 <p align="center">
 <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/visByTags.jpg" width="600"/>
 <p/>
+
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/colourBy.jpg" align="left" height="200">So, if you are interested in highlighting, for example, all religious monuments, or all places related to railway stations that have been annotated, bear in mind what is the tag that you are entering first. If you change your mind about tags order, you can always drag them around to be re-positioned.
 
 
 ### Visualising by part:
