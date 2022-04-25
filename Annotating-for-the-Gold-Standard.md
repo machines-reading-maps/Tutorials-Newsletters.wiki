@@ -10,9 +10,6 @@ You can use a mix of bounding boxes and bounding polygons for annotation based o
 * Second choice: rotated bounding box (rotated text labels)
 * Third choice: bounding polygon (curved text labels, e.g., river name)
 
-(GIF image of Recogito interface)
-
-### When to create separate bounding boxes (polygons)?
 
 If the **spacing between words or characters is larger than the font size**, annotate each character instead of the whole word/phrase and group them. 
 
