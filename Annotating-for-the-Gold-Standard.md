@@ -22,3 +22,4 @@ Transcribe the exact text in bounding boxes or bounding polygons. Please follow 
 
 ## Linking to external knowledge bases
 
+TBA
