@@ -1,8 +1,7 @@
 # Annotation Guidelines for the Public
 
 **Objective**
-
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/model_annotation.jpg" width="400"/ align="right">
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/model_annotation.jpg" align="right" height="250">
 Our goal is to annotate all the labels that appear on this historical map of Edinburgh, including both words (like place names) and numbers (like distances or heights). This is how an annotation should look: a box is drawn around each word of a label, then tags are added, and, when possible, a link to an external resource is found. 
 
 We will explain in more detail how to use the platform for this transcription event in the following steps.
