@@ -12,7 +12,9 @@ You can use a mix of bounding boxes and bounding polygons for annotation based o
 
 (GIF image of Recogito interface)
 
-If the spacing between words or characters is larger than the font size, annotate each character instead of the whole word/phrase and group them (blue box in figure below). 
+### When to create separate bounding boxes (polygons)?
+
+If the **spacing between words or characters is larger than the font size**, annotate each character instead of the whole word/phrase and group them. 
 
 ![spacing](https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/spacing_grouping.png)
 
