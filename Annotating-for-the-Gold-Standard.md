@@ -6,9 +6,10 @@ We encourage annotators to go through and follow our annotation guidelines for g
 
 You can use a mix of bounding boxes and bounding polygons for annotation based on the choices below. Note that the bounding boxes should stay in a simple form.
 
-First choice: axis-aligned bounding box (horizontal/vertical text labels)
-Second choice: rotated bounding box (rotated text labels)
-Third choice: bounding polygon (curved text labels, e.g., river name)
+* First choice: axis-aligned bounding box (horizontal/vertical text labels)
+* Second choice: rotated bounding box (rotated text labels)
+* Third choice: bounding polygon (curved text labels, e.g., river name)
+
 (GIF image of Recogito interface)
 
 If the spacing between words or characters is larger than the font size, annotate each character instead of the whole word/phrase and group them (refer to figure below). Please use your judgment for determining appropriate choice.
