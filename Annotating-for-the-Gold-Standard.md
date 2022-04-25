@@ -20,8 +20,10 @@ Please use your judgment for determining appropriate choice.
 
 ## Transcribing the text
 
-Transcribe the exact text in bounding boxes or bounding polygons. Please follow the same form as it appears either in lower or upper cases.
+Transcribe the exact text in bounding boxes or bounding polygons. Please **follow the same form as it appears** either in lower or upper cases.
 
+
+(temporary) Hierarchy grouping 
 ![underbar](https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/underbar_case.png)
 
 
