@@ -25,13 +25,13 @@ TIP: be sure to enclose all the relevant letters in the box, and, if possible, t
 ## STEP TWO: TRANSCRIPTION
 The annotation pop-up has a “transcription” field. Here is where you are supposed to write the word that you are annotating from the map. Please, transcribe the word exactly as you see it, even if it is an abbreviation, or if the current name may have changed. Use upper or lowercase as they are printed on the map. This information about former names is actually very interesting to us. 
 <p align="center">
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/transcription.png"  height="300">
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/transcription.png"  height="250">
 <p/>
 
 If you want, you may add the unabbreviated name in the “comment” field, but you don’t have to.
 
 ## STEP THREE: GROUPING (OPTIONAL)
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/group.gif" align="right" height="350">If the label is made of two or more words (for example “Royal Hospital”), you can encase them in a single box. This would make the annotation quicker. But if you have some extra time, it would be even better if you could create a box for each word (one for “Royal” and one for “Hospital”), and then join them using the grouping feature.
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/group.gif" align="right" height="300">If the label is made of two or more words (for example “Royal Hospital”), you can encase them in a single box. This would make the annotation quicker. But if you have some extra time, it would be even better if you could create a box for each word (one for “Royal” and one for “Hospital”), and then join them using the grouping feature.
 
 You can read more about how to group annotations at the bottom of [this page](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface).
 
