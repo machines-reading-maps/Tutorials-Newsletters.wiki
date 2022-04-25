@@ -11,7 +11,7 @@ Second choice: rotated bounding box (rotated text labels)
 Third choice: bounding polygon (curved text labels, e.g., river name)
 (GIF image of Recogito interface)
 
-If the spacing between words or characters is larger than the font size, annotate each character instead of the whole word/phrase and group them. Please use your judgment for determining appropriate choice.
+If the spacing between words or characters is larger than the font size, annotate each character instead of the whole word/phrase and group them (refer to figure below). Please use your judgment for determining appropriate choice.
 
 ![spacing](https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/spacing.png)
 
