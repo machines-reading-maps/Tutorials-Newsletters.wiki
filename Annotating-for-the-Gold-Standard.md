@@ -14,7 +14,7 @@ You can use a mix of bounding boxes and bounding polygons for annotation based o
 
 If the spacing between words or characters is larger than the font size, annotate each character instead of the whole word/phrase and group them (blue box in figure below). 
 
-![spacing](https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/spacing.png)
+![spacing](https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/spacing_grouping.png)
 
 Please use your judgment for determining appropriate choice.
 
