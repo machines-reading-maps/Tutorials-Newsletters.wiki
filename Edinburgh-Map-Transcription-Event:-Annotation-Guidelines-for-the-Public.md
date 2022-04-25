@@ -50,7 +50,7 @@ TIP: Recogito will autocomplete the tag when you start typing one of the words l
 If you have annotated a unique feature (like a street name or a named building), after you transcribe the label you can link it to an external resource such as WikiData or OpenStreetMap by clicking on the “geotagging” option. More information on how to use the geotagging can be found [here](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Geotagging). 
 
 <p align="center">
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/strand.jpg" width="400"/>
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/strand.jpg" width="500"/>
 <p/>
 
 When you click on “geotagging”, the interface tries to match the text in the transcription field with a record on its internal library of places. 
