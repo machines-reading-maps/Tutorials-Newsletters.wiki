@@ -22,6 +22,9 @@ Please use your judgment for determining appropriate choice.
 
 Transcribe the exact text in bounding boxes or bounding polygons. Please follow the same form as it appears either in lower or upper cases.
 
+![underbar](https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/underbar_case.png)
+
+
 ## Linking to external knowledge bases
 
 TBA
