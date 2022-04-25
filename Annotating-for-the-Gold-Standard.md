@@ -13,7 +13,7 @@ Third choice: bounding polygon (curved text labels, e.g., river name)
 
 If the spacing between words or characters is larger than the font size, annotate each character instead of the whole word/phrase and group them. Please use your judgment for determining appropriate choice.
 
-(Sample images in incorrect or correct way)
+![spacing](https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/spacing.png)
 
 
 ## Transcribing the text
