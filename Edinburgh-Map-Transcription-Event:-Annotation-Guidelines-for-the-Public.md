@@ -45,6 +45,7 @@ The annotation pop-up has a field for tags. Creating tags is very easy, just typ
 * OTHER: we know that there are many, many things that do not fall in any of these categories. What about farmland? Mines? Cemeteries? If you feel like what you are annotating does not fit neatly in any of the four categories above, just tag it as “other”. It may sound too generic, but it is still very useful to us to know that it does not belong to any of the other categories. So, don’t be shy with the “other” tag! 
 
 TIP: If there is anything you are not sure about, and you want to flag the annotation to the attention of the organisers, you can add the special tag "CHECK".
+
 TIP: Recogito will autocomplete the tag when you start typing one of the words listed above.
 
 ## STEP FIVE: GEOTAGGING
