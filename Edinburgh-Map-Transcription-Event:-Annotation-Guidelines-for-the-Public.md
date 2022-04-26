@@ -38,7 +38,7 @@ You can read more about how to group annotations at the bottom of [this page](ht
 ## STEP FOUR: TAGS
 The annotation pop-up has a field for tags. Creating tags is very easy, just type in the “Add tag” area and then press the “enter” key to confirm. If you see the tag encased in a rectangle, then you have successfully added a tag to your annotation. In this event we ask you to add only one tag to each annotation, related to the kind of place or object the text is describing or naming. Please, select one option from this list of five:
 
-* AREA: for all county names, district names, cities, towns and hamlets. If it is an administrative division or a populated settlement, “area” is the tag for you!
+* AREA: <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tagArea.jpg" align="right" height="50">for all county names, district names, cities, towns and hamlets. If it is an administrative division or a populated settlement, “area” is the tag for you!
 * STREET: use this tag for all street and road names, but also for squares, courtyards, crescents or, basically, anything that could be used as an address.
 * BUILDING: use this tag for any built structure, rural or urban: palaces, hospitals, theatres, but also windmills or warehouses.
 * NATURAL: this tag can be applied to all natural features, such as rivers, hills, mountains, creeks, bays and so on. 
