@@ -56,7 +56,7 @@ If you have annotated a unique feature (like a street name or a named building),
 <p/>
 
 When you click on “geotagging”, the interface tries to match the text in the transcription field with a record on its internal library of places. 
-When annotating historical maps, it is possible to find that things like buildings or streets have changed. They may have been destroyed during the war, renamed for political reasons, repurposed, or moved to a more suitable location. In these cases, it is possible that we have more than one record for the same object: one for its former, historical status, and one for its current one. Please, choose the record that better reflects the information on the map.
+When annotating historical maps, you may find that things like buildings or streets have changed. They may have been destroyed during the war, renamed for political reasons, repurposed, or moved to a more suitable location. In these cases, it is possible that we have more than one record for the same object: one for its former, historical status, and one for its current one. Please, choose the record that better reflects the information on the map.
 
 If you are unsure about the correct match, or if you can’t find any link in our external resources, feel free to ignore the geotagging option.
 
