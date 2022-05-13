@@ -31,9 +31,9 @@ The annotation pop-up has a “transcription” field. Here is where you are sup
 If you want, you may add the unabbreviated name in the “comment” field, but you don’t have to.
 
 ## STEP THREE: GROUPING (OPTIONAL)
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/group.gif" align="right" height="300">If the label is made of two or more words (for example “Royal Hospital”), you can encase them in a single box. This would make the annotation quicker. But if you have some extra time, it would be even better if you could create a box for each word (one for “Royal” and one for “Hospital”), and then join them using the grouping feature.
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/group.gif" align="right" height="300">If the label is made of two or more words (for example “Royal Hospital”), you can encase them in a single box. This would make the annotation quicker. But if you have some extra time, it would be even better if you could create a box for each word (one for “Royal” and one for “Hospital”), and then join them using the grouping feature. If you group the tags, ideally, please always start from the first word (in our example: "Royal") and then tick the "ordered" option. 
 
-You can read more about how to group annotations at the bottom of [this page](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface).
+You can read more about how to group annotations at the bottom of [this page](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface), or look at the brief animation on this page.
 
 ## STEP FOUR: TAGS
 The annotation pop-up has a field for tags. Creating tags is very easy, just type in the “Add tag” area and then press the “enter” key to confirm. If you see the tag encased in a rectangle, then you have successfully added a tag to your annotation. In this event we ask you to add only one tag to each annotation, related to the kind of place or object the text is describing or naming. Please, select one option from this list of five:
@@ -55,8 +55,9 @@ If you have annotated a unique feature (like a street name or a named building),
 <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/strand.jpg" width="500"/>
 <p/>
 
-When you click on “geotagging”, the interface tries to match the text in the transcription field with a record on its internal library of places. 
-When annotating historical maps, you may find that things like buildings or streets have changed. They may have been destroyed during the war, renamed for political reasons, repurposed, or moved to a more suitable location. In these cases, it is possible that we have more than one record for the same object: one for its former, historical status, and one for its current one. Please, choose the record that better reflects the information on the map.
+When you click on “geotagging”, the interface tries to match the text in the transcription field with a record on its internal library of places. It is very likely that you will have multiple options to choose from. This is due to two main reasons:
+* a) The nature of data in Open Street Map. A street name, for example, may appear as a generic centre point (called "node"), as well as a line (called "way"). In many cases, a line has even more than one segment. Choosing any of these options would be correct, and very useful. You can always add more geotags, as long as they are all relevant. Just click again on the "geotagging" button.
+* b) The names of buildings or streets have changed. They may have been destroyed during the war, renamed for political reasons, repurposed, or moved to a different location. In these cases, it is possible that we have more than one record for the same object: one for its former, historical status, and one for its current one. You can choose the option that seems more suitable to you, or add more geotags and record all options.
 
 If you are unsure about the correct match, or if you can’t find any link in our external resources, feel free to ignore the geotagging option.
 
@@ -81,9 +82,9 @@ The OS maps, like all maps, are full of features that are difficult to define, a
 **If there is some additional text, like a building’s capacity, should I group it with the building’s name?**
 Yes, please, if some additional text refers specifically to an entity like a building or an area we would be grateful if you could associate this information with the name through the grouping feature (see STEP FIVE). 
 
-What are we going to do with the data after the event?
+**What are we going to do with the data after the event?
+The data will be made freely available for download from the NLS Data Foundry. We also plan to make the data searchable through an interactive web-mapping viewer on the NLS website. The data will also be used by the Machines Reading Maps project to refine and improve on their tools for text recognition from OS historical maps, hopefully allowing the wider automatic recognition of text from OS 25 inch maps.
 
-Do I get any credit for my work?
 
 
 
