@@ -82,7 +82,7 @@ The OS maps, like all maps, are full of features that are difficult to define, a
 **If there is some additional text, like a building’s capacity, should I group it with the building’s name?**
 Yes, please, if some additional text refers specifically to an entity like a building or an area we would be grateful if you could associate this information with the name through the grouping feature (see STEP FIVE). 
 
-**What are we going to do with the data after the event?
+**What are we going to do with the data after the event?**
 The data will be made freely available for download from the NLS Data Foundry. We also plan to make the data searchable through an interactive web-mapping viewer on the NLS website. The data will also be used by the Machines Reading Maps project to refine and improve on their tools for text recognition from OS historical maps, hopefully allowing the wider automatic recognition of text from OS 25 inch maps.
 
 
