@@ -9,7 +9,7 @@ We will explain in more detail how to use the platform for this transcription ev
 **Important**: Remember to refresh the page often, to see the work of the other users appearing in real time on the map, so we avoid duplication of effort. 
 
 ## BEFORE WE START
-Please, create a free account on Recogito at: https://recogito.uksouth.cloudapp.azure.com then access the map of Edinburgh clicking on this link: (link)
+Please, create a free account on Recogito at: https://recogito.uksouth.cloudapp.azure.com then access the map of Edinburgh clicking [here](https://maps.nls.uk/transcriptions/edinburgh/)
 
 To facilitate the transcription process, the map has been divided into segments.
 
@@ -18,7 +18,9 @@ Select the most appropriate drawing tool from the menu on the right. To annotate
 
 <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tilted.gif" width="350" align="left">
 
-For more complex shapes, you can use the polygon drawing tool. In general, the simplest box is always preferred. You can find more information on the various drawing tools [here](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Document-view-and-annotation-tools). 
+For more complex shapes, you can use the polygon drawing tool. In general, the simplest box is always preferred. You can find more information on the various drawing tools [here](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Document-view-and-annotation-tools).
+
+If a name is made of two words, like "Edinburgh Castle", please create one box for each word.
 
 TIP: be sure to enclose all the relevant letters in the box, and, if possible, try not to include anything else (like tree icons or other symbols). It’s ok if these are in the background ‘behind’ the text, but eliminating extra features beyond the text characters is best.
 
@@ -28,10 +30,8 @@ The annotation pop-up has a “transcription” field. Here is where you are sup
 <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/transcription.png"  height="250">
 <p/>
 
-If you want, you may add the unabbreviated name in the “comment” field, but you don’t have to.
-
 ## STEP THREE: GROUPING (OPTIONAL)
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/group.gif" align="right" height="300">If the label is made of two or more words (for example “Royal Hospital”), you can encase them in a single box. This would make the annotation quicker. But if you have some extra time, it would be even better if you could create a box for each word (one for “Royal” and one for “Hospital”), and then join them using the grouping feature. If you group the tags, ideally, please always start from the first word (in our example: "Royal") and then tick the "ordered" option. 
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/group.gif" align="right" height="300">If the label is made of two or more words (for example “Royal Hospital”), you should have created a box for each word (one for “Royal” and one for “Hospital”). Now you can join them using the grouping feature. When you group the annotations, please always start from the first word (in our example: "Royal") and then tick the "ordered" option. 
 
 You can read more about how to group annotations at the bottom of [this page](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface), or look at the brief animation on this page.
 
