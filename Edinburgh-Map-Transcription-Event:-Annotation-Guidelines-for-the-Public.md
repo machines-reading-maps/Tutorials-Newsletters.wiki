@@ -29,7 +29,7 @@ The annotation pop-up has a “transcription” field. Here is where you are sup
 <p align="center">
 <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/transcription.png"  height="250">
 <p/>
-If your transcription is an abbreviation, please spell this out in the "comment" field - so 'Sch.' in the transcription should have 'School' in the Comment field. Please consult [NLS OS guide to abbreviations](https://maps.nls.uk/os/abbrev/index.html) for reference.
+If your transcription is an abbreviation, please spell this out in the "comment" field - so 'Sch.' in the transcription should have 'School' in the Comment field. Please consult NLS guide to abbreviations for OS Maps at: https://maps.nls.uk/os/abbrev/index.html.
 
 ## STEP THREE: GROUPING
 <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/group.gif" align="right" height="300">If the label is made of two or more words (for example “Royal Hospital”), you should have created a box for each word (one for “Royal” and one for “Hospital”). Now you can join them using the grouping feature. When you group the annotations, please always start from the first word (in our example: "Royal") and then tick the "ordered" option. 
