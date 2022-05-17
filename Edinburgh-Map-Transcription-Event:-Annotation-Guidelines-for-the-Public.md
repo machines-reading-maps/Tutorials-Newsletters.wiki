@@ -11,7 +11,7 @@ We will explain in more detail how to use the platform for this transcription ev
 ## BEFORE WE START
 Please, create a free account on Recogito at: https://recogito.uksouth.cloudapp.azure.com then access the map of Edinburgh clicking [here](https://maps.nls.uk/transcriptions/edinburgh/)
 
-To facilitate the transcription process, the map has been divided into segments.
+To facilitate the transcription process, the map has been divided into segments. Please, choose an area to start the annotation.
 
 ## STEP ONE: CREATING BOUNDING BOXES
 Select the most appropriate drawing tool from the menu on the right. To annotate text, we would recommend using the straight box or the tilted box. 
@@ -29,8 +29,9 @@ The annotation pop-up has a “transcription” field. Here is where you are sup
 <p align="center">
 <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/transcription.png"  height="250">
 <p/>
+If your transcription is an abbreviation, please spell this out in the "comment" field - so 'Sch.' in the transcription should have 'School' in the Comment field. Please consult NLS [OS guide to abbreviations](https://maps.nls.uk/os/abbrev/index.html) for reference.
 
-## STEP THREE: GROUPING (OPTIONAL)
+## STEP THREE: GROUPING
 <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/group.gif" align="right" height="300">If the label is made of two or more words (for example “Royal Hospital”), you should have created a box for each word (one for “Royal” and one for “Hospital”). Now you can join them using the grouping feature. When you group the annotations, please always start from the first word (in our example: "Royal") and then tick the "ordered" option. 
 
 You can read more about how to group annotations at the bottom of [this page](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface), or look at the brief animation on this page.
@@ -38,30 +39,15 @@ You can read more about how to group annotations at the bottom of [this page](ht
 ## STEP FOUR: TAGS
 The annotation pop-up has a field for tags. Creating tags is very easy, just type in the “Add tag” area and then press the “enter” key to confirm. If you see the tag encased in a rectangle, then you have successfully added a tag to your annotation. In this event we ask you to add only one tag to each annotation, related to the kind of place or object the text is describing or naming. Please, select one option from this list of five:
 
-* AREA: <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tagArea.jpg" align="right" width="120">for all county names, district names, cities, towns and hamlets. If it is an administrative division or a populated settlement, “area” is the tag for you!
-* STREET: <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tagStreet.jpg" align="right" width="120">use this tag for all street and road names, but also for squares, courtyards, crescents or, basically, anything that could be used as an address.
-* BUILDING: <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tagBuilding.jpg" align="right" width="120">use this tag for any built structure, rural or urban: palaces, hospitals, theatres, but also windmills or warehouses.
-* NATURAL: <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tagNatural.jpg" align="right" width="120">this tag can be applied to all natural features, such as rivers, hills, mountains, creeks, bays and so on. 
-* OTHER: <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tagOther.jpg" align="right" width="120">we know that there are many, many things that do not fall in any of these categories. What about farmland? Mines? Cemeteries? If you feel like what you are annotating does not fit neatly in any of the four categories above, just tag it as “other”. It may sound too generic, but it is still very useful to us to know that it does not belong to any of the other categories. So, don’t be shy with the “other” tag! 
+* area: <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tagArea.jpg" align="right" width="120">for all county names, district names, cities, towns and hamlets. If it is an administrative division or a populated settlement, “area” is the tag for you!
+* street: <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tagStreet.jpg" align="right" width="120">use this tag for all street and road names, but also for squares, courtyards, crescents or, basically, anything that could be used as an address.
+* building: <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tagBuilding.jpg" align="right" width="120">use this tag for any built structure, rural or urban: palaces, hospitals, theatres, but also windmills or warehouses.
+* natural: <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tagNatural.jpg" align="right" width="120">this tag can be applied to all natural features, such as rivers, hills, mountains, creeks, bays and so on. 
+* other: <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/tagOther.jpg" align="right" width="120">we know that there are many, many things that do not fall in any of these categories. What about farmland? Mines? Cemeteries? If you feel like what you are annotating does not fit neatly in any of the four categories above, just tag it as “other”. It may sound too generic, but it is still very useful to us to know that it does not belong to any of the other categories. So, don’t be shy with the “other” tag! 
 
-TIP: If there is anything you are not sure about, and you want to flag the annotation to the attention of the organisers, you can add the special tag "CHECK".
+TIP: If there is anything you are not sure about, and you want to flag the annotation to the attention of the organisers, you can add the special tag "check".
 
 TIP: Recogito will autocomplete the tag when you start typing one of the words listed above.
-
-## STEP FIVE: GEOTAGGING
-If you have annotated a unique feature (like a street name or a named building), after you transcribe the label you can link it to an external resource such as WikiData or OpenStreetMap by clicking on the “geotagging” option. More information on how to use the geotagging can be found [here](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Geotagging). 
-
-<p align="center">
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/strand.jpg" width="500"/>
-<p/>
-
-When you click on “geotagging”, the interface tries to match the text in the transcription field with a record on its internal library of places. It is very likely that you will have multiple options to choose from. This is due to two main reasons:
-* a) The nature of data in Open Street Map. A street name, for example, may appear as a generic centre point (called "node"), as well as a line (called "way"). In many cases, a line has even more than one segment. Choosing any of these options would be correct, and very useful. You can always add more geotags, as long as they are all relevant. Just click again on the "geotagging" button.
-* b) The names of buildings or streets have changed. They may have been destroyed during the war, renamed for political reasons, repurposed, or moved to a different location. In these cases, it is possible that we have more than one record for the same object: one for its former, historical status, and one for its current one. You can choose the option that seems more suitable to you, or add more geotags and record all options.
-
-If you are unsure about the correct match, or if you can’t find any link in our external resources, feel free to ignore the geotagging option.
-
-TIP: Records for historical places in WikiData are often marked by words like “former”, “disappeared”, “disused” and so on.
 
 ## FAQ
 **What if I made a mistake?**
