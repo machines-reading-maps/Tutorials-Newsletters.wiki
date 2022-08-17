@@ -41,13 +41,32 @@ When the names with large spacing are also compound, they need a little extra el
 
 ## 2. TRANSCRIBING THE TEXT
 
-Transcribe the exact text in bounding boxes or bounding polygons. Please **follow the same form as it appears** either in lower or upper cases.
+We transcribed the text exactly as it appeared on the map. That included abbreviations, capitalisation, or names different from the current ones. The text also needs to be transcribed completely, i.e. every single word or number.
 
+Transcribing compound labels with large spacing
+Ideally, when annotating this kind of map text, we would group the characters from each word first, and then create a higher-level group to group the words together, as we do with the regular compound labels. However, this function is not available yet in the current interface, so we needed a suitable workaround. The issue is representing the space between words that disappears when all characters of a compound name are grouped together (like the space between “Saint” and “Louis” in our example). That space is crucial for the algorithm to correctly identify the letters S A N T L O U I S and understand that it is a name made up of two separate but related words. To make that space apparent, we have added a “_” sign in place of the separation between words. The sign is arbitrary, but needs to be used consistently. 
 
-(temporary) Hierarchy grouping 
 ![underbar](https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/underbar_case.png)
 
+### Transcribing incomplete or unclear text
+Especially when dealing with older maps, it is not uncommon that the text is partly obscured or hard to read. Instead of excluding these labels from our corpus, we decided to record as much information as possible, and to document the gaps in the transcription process.
 
-## Linking to external knowledge bases
+**Known number of characters**: When a word on the map has a definite number of characters that are missing or illegible, we substitute each of them in the transcription with the sign “*”. So, for example, if a place name could be either “falter” or “salter” we will transcribe is as “*alter”. If the third character could be either an “i” or an “l” we’ll transcribe it as “*a*ter”.
 
-TBA
+**Unknown number of characters**: In some cases, it is not possible to guess exactly how many characters are unclear. When transcribing this kind of labels we will represent these more generic gaps with the double square brackets signs “[]”. Going back to our previous example, if all we could read of the place name were the final characters “ter” and we had no idea about the number of the characters composing the first part of the name, we would transcribe the label as “[]ter”.
+
+**Mistakes and incorrect text**
+To create reliable gold standard annotation while being philologically rigorous, it is important that no corrections are made during the transcription process. We can add clarifications in the comments field of the annotation interface, or let the disambiguation work to the links to external knowledge bases. Errors and other idiosyncrasies that we can find on the maps are actually very valuable pieces of information that can tell us a lot about place interpretation as well as the map making process itself.
+
+### Transcribing outside the neatline
+The task of transcribing everything on each map includes all the text that is outside the neatline, and somehow not part of the representation of the place. This includes information about the cartographers, the printers, dates and time of publication and various kinds of additional and complementary information. Text outside the neatline will be annotated following the same principles. The words that make up a sentence outside the neatline don’t need to be grouped, unless they form a compound place name or a personal name.
+
+## 3. LINKING TO EXTERNAL KNOWLEDGE BASES
+
+The linking process during the annotation of text on maps is still very experimental, and we are in the process of refining our guidelines around this step of the gold standard creation workflow. Different approaches are required by the different nature of each KB. Here follows a work in progress version of our guidelines that accounts for the two main external data sources that we employed during the manual annotation for the gold standard: WikiData (WD) and OpenStreetMap (OSM).
+
+**Links to Open Street Map**: A name on the map may return multiple matches with OSM entities. For example, a street name may return positive matches with a OSM node that identifies the whole street, as well as one or more segments of its trajectory. Each of these matches would be correct, and there is not a preferable choice among them. For the creation of a useful gold standard, a link with OSM is good as long as it identifies a connection between the label on the map and something in the OSM library. It doesn’t matter which of the options is chosen and it is by no means necessary to link all the available correct ones.
+
+**Links to WikiData**: When dealing with historical maps it is important to account for the many changes that the landscape may have undergone and that are not necessarily recorded in a resource such as OSM that has no purpose in featuring information about the past of a place. For this reason, although OSM is a very rich and valuable resource, we felt the need to complement it with another dataset that may have more historical information and enable a more accurate representation of the chronological evolution of a place.
+
+It is exactly this temporal dimension that makes the matches between place names on the map and wikidata items sometimes not immediately apparent. Links between past location and modern entities, or modern location and past names and functions are not only considered correct but also encouraged. When wikidata has two matches for a place name on the map (for example an entity for a former military hospital and an entry for the boarding school it became after the war) both should be connected to the annotation.
