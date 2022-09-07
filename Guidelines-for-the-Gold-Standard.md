@@ -53,18 +53,20 @@ Ideally, when annotating this kind of map text, we would group the characters fr
 ### Transcribing incomplete or unclear text
 Especially when dealing with older maps, it is not uncommon that the text is partly obscured or hard to read. Instead of excluding these labels from our corpus, we record as much information as possible, and document the gaps using standard conventions for accounting for uncertainty.
 
-**Known number of characters**: When a word on the map has a any number of characters that are missing or illegible, we substitute each of them in the transcription with the sign “*”. So, for example, if a place name could be either “falter” or “salter” we will transcribe is as “*alter”. If the third character could be either an “i” or an “l” we’ll transcribe it as “*/a*ter”.
+**Known number of characters**: When a word on the map has a any number of characters that are missing or illegible, we substitute each of them in the transcription with the sign “*”. So, for example, if a place name could be either “falter” or “salter” we will transcribe is as “*alter”. If the third character could be either an “i” or an “l” we’ll transcribe it as “*a*ter”.
 
-**Unknown number of characters**: In some cases, it is not possible to guess exactly how many characters are unclear. When transcribing this kind of labels we will represent these more generic gaps with the double square brackets signs “[]”. Going back to our previous example, if all we could read of the place name were the final characters “ter” and we had no idea about the number of the characters composing the first part of the name, we would transcribe the label as “[]ter”.
+**Unknown number of characters**: In some cases, it is not possible to guess exactly how many characters are unclear. When transcribing this kind of labels we will represent these more generic gaps with the double square brackets signs “[ ]”. Going back to our previous example, if all we could read of the place name were the final characters “ter” and we had no idea about the number of the characters composing the first part of the name, we would transcribe the label as “[ ]ter”.
+
+*If you feel confident* in guessing what character/numeral should be inside the brackets, insert this within the brackets.
 
 **Spacing**
 TBC
 
 **Mistakes and incorrect text**
-To create reliable gold standard annotation while being philologically rigorous, it is important that no corrections are made during the transcription process. We can add clarifications in the comments field of the annotation interface, or let the disambiguation work to the links to external knowledge bases. Errors and other idiosyncrasies that we can find on the maps are actually very valuable pieces of information that can tell us a lot about place interpretation as well as the map making process itself.
+To create reliable gold standard annotations while being philologically rigorous, it is important that no corrections are made during the transcription process. We can add clarifications in the comments field of the annotation interface. Errors and other idiosyncrasies that we find on the maps are actually very valuable pieces of information that can tell us a lot about place interpretation as well as the map making process itself.
 
 ### Transcribing outside the neatline
-The task of transcribing everything on each map includes all the text that is outside the neatline, and somehow not part of the representation of the place. This includes information about the cartographers, the printers, dates and time of publication and various kinds of additional and complementary information. Text outside the neatline will be annotated following the same principles. The words that make up a sentence outside the neatline don’t need to be grouped, unless they form a compound place name or a personal name.
+The task of transcribing everything on each map includes all the text that is outside the neatline, and somehow not part of the representation of the place. This includes information about the cartographer, the printer, dates of publication, and various kinds of additional and complementary information. Text outside the neatline will be annotated following the same principles as those for the content inside the neatline. The words that make up a sentence outside the neatline don’t need to be grouped, unless they form a compound place name or a personal name: names with more than one word should be grouped.
 
 ### Abbreviations
 
@@ -77,3 +79,7 @@ The linking process during the annotation of text on maps is still very experime
 **Links to WikiData**: When dealing with historical maps it is important to account for the many changes that the landscape may have undergone and that are not necessarily recorded in a resource such as OSM that has no purpose in featuring information about the past of a place. For this reason, although OSM is a very rich and valuable resource, we felt the need to complement it with another dataset that may have more historical information and enable a more accurate representation of the chronological evolution of a place.
 
 It is exactly this temporal dimension that makes the matches between place names on the map and wikidata items sometimes not immediately apparent. Links between past location and modern entities, or modern location and past names and functions are not only considered correct but also encouraged. When wikidata has two matches for a place name on the map (for example an entity for a former military hospital and an entry for the boarding school it became after the war) both should be connected to the annotation.
+
+## SEMANTIC TYPE TAGGING
+
+TBC
