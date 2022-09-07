@@ -23,37 +23,37 @@ When drawing the bounding polygons around the text, it is important that all cha
 
 Pay special attention to longer letters (such as “f” or “p” and initials).
 
-**Overlaps**: When the text on the map is particularly dense, it is likely that the polygons will slightly overlap, but that won’t create any problem. When possible, try to avoid including any element in the bounding polygon that is not the annotated text (like icons or other words), although we are aware that this is not always possible.
+**Overlaps**: When the text on the map is particularly dense, it is likely that the polygons will slightly overlap, but that is OK. When possible, try to avoid including any element in the bounding polygon that is not the annotated text (like icons, building outlines, or other words), although we are aware that this is not always possible.
 
 ### How many polygons? 
-Maps feature different kinds of longer text such as compound names or additional information (distance, height, capacity ect). We wanted to be able to capture the relationship between the components, while, at the same time, creating useful and precise data for the evaluation of the algorithm.
+Maps feature different kinds of longer text such as compound names or additional information (distance, height, capacity, etc.). We want to be able to capture the relationship between these related components, while, at the same time, creating useful and precise data for evaluating the model.
 
-**Compound labels**: for compound labels we create one separate polygon for each word (including small particles such as “of” or “at” or digits). All components of the same label are then recorded as part of a single entity through the grouping function. You can read more about how grouping works here. We use the numbered group option, so that we know what is the order of the words in the label. 
+**Compound labels and grouping**: for compound labels we create one separate polygon for each word (including short words, abbreviations, or digits). All components of the same label are then recorded as part of a single entity through the grouping function. You can read more about how grouping works *here*. We use the numbered group option, so that we know the order of the words in a multi-word label. 
 
-We apply the same principle when there is extra text attached to a place name. Each word is enclosed in a bounding polygon, and then they are all grouped together. 
+We apply the same principle when there is any other extra text attached to a place name, for example the height of a mountain or the capacity of a theatre. Each word is enclosed in a bounding polygon, and then they are all grouped together and ordered. 
 
-**Punctuation**: Signs such as parentheses, dots or commas, are included with the word immediately preceding (or following).
+**Punctuation**: Signs such as parentheses, dots, or commas are included with the word that they relate to. Do not annotate them separately.
 
 ![spacing](https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/spacing_grouping.png)
 
-**Text with large spacing**: Some words on the map are printed with a larger gap between the characters. This is usually the case for names of regions or counties, that are supposed to cover a large area of the map and still be readable. When annotating these labels, for the purpose of evaluating and improving mapKurator performance, it is better to encase each character in a single polygon, and then group them. As a general rule, we annotated map text in this way when the space between characters was larger than the characters themselves.
+**Text with large spacing**: Some words on maps are printed with a large gap between characters. This is usually the case for names of regions or counties that describe a large area of the map. When annotating these labels, for the purpose of evaluating and improving mapKurator performance, it is better to encase each character in a single polygon, and then group those characters together as a word. As a general rule, we annotate map text in this way when the space between characters is larger than the size of the characters themselves.
 
 When the names with large spacing are also compound, they need a little extra element during the annotation process that is detailed below, when discussing transcriptions.
 
 
 ## 2. TRANSCRIBING THE TEXT
 
-We transcribed the text exactly as it appeared on the map. That included abbreviations, capitalisation, or names different from the current ones. The text also needs to be transcribed completely, i.e. every single word or number.
+We transcribe the text exactly as it appear on the map. That includes abbreviations, capitalisation, or name spellings that my vary from current ones. The text also needs to be transcribed completely, i.e. every single word, punctuation mark, and number.
 
-Transcribing compound labels with large spacing
-Ideally, when annotating this kind of map text, we would group the characters from each word first, and then create a higher-level group to group the words together, as we do with the regular compound labels. However, this function is not available yet in the current interface, so we needed a suitable workaround. The issue is representing the space between words that disappears when all characters of a compound name are grouped together (like the space between “Saint” and “Louis” in our example). That space is crucial for the algorithm to correctly identify the letters S A N T L O U I S and understand that it is a name made up of two separate but related words. To make that space apparent, we have added a “_” sign in place of the separation between words. The sign is arbitrary, but needs to be used consistently. 
+### Transcribing compound labels with large spacing
+Ideally, when annotating this kind of map text, we would group the characters from each word first, and then create a higher-level group to group the words together, as we do with the regular compound labels. However, this function is not available yet in the current interface, so we need a suitable workaround. The issue is representing the space between words that disappears when all characters of a compound name are grouped together (like the space between “Saint” and “Louis” in our example). That space is crucial for the model to correctly identify the letters S A N T L O U I S and understand that it is a name made up of two separate, but linked, words. To record that space, we add a “_” sign to represent the separation between words. The sign is arbitrary, but needs to be used consistently. 
 
 ![underbar](https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/underbar_case.png)
 
 ### Transcribing incomplete or unclear text
-Especially when dealing with older maps, it is not uncommon that the text is partly obscured or hard to read. Instead of excluding these labels from our corpus, we decided to record as much information as possible, and to document the gaps in the transcription process.
+Especially when dealing with older maps, it is not uncommon that the text is partly obscured or hard to read. Instead of excluding these labels from our corpus, we record as much information as possible, and document the gaps using standard conventions for accounting for uncertainty.
 
-**Known number of characters**: When a word on the map has a definite number of characters that are missing or illegible, we substitute each of them in the transcription with the sign “*”. So, for example, if a place name could be either “falter” or “salter” we will transcribe is as “*alter”. If the third character could be either an “i” or an “l” we’ll transcribe it as “*a*ter”.
+**Known number of characters**: When a word on the map has a any number of characters that are missing or illegible, we substitute each of them in the transcription with the sign “*”. So, for example, if a place name could be either “falter” or “salter” we will transcribe is as “*alter”. If the third character could be either an “i” or an “l” we’ll transcribe it as “*\a*ter”.
 
 **Unknown number of characters**: In some cases, it is not possible to guess exactly how many characters are unclear. When transcribing this kind of labels we will represent these more generic gaps with the double square brackets signs “[]”. Going back to our previous example, if all we could read of the place name were the final characters “ter” and we had no idea about the number of the characters composing the first part of the name, we would transcribe the label as “[]ter”.
 
@@ -62,6 +62,8 @@ To create reliable gold standard annotation while being philologically rigorous,
 
 ### Transcribing outside the neatline
 The task of transcribing everything on each map includes all the text that is outside the neatline, and somehow not part of the representation of the place. This includes information about the cartographers, the printers, dates and time of publication and various kinds of additional and complementary information. Text outside the neatline will be annotated following the same principles. The words that make up a sentence outside the neatline don’t need to be grouped, unless they form a compound place name or a personal name.
+
+### Abbreviations
 
 ## 3. LINKING TO EXTERNAL KNOWLEDGE BASES
 
