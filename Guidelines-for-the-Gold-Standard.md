@@ -53,9 +53,12 @@ Ideally, when annotating this kind of map text, we would group the characters fr
 ### Transcribing incomplete or unclear text
 Especially when dealing with older maps, it is not uncommon that the text is partly obscured or hard to read. Instead of excluding these labels from our corpus, we record as much information as possible, and document the gaps using standard conventions for accounting for uncertainty.
 
-**Known number of characters**: When a word on the map has a any number of characters that are missing or illegible, we substitute each of them in the transcription with the sign “*”. So, for example, if a place name could be either “falter” or “salter” we will transcribe is as “*alter”. If the third character could be either an “i” or an “l” we’ll transcribe it as “*\a*ter”.
+**Known number of characters**: When a word on the map has a any number of characters that are missing or illegible, we substitute each of them in the transcription with the sign “*”. So, for example, if a place name could be either “falter” or “salter” we will transcribe is as “*alter”. If the third character could be either an “i” or an “l” we’ll transcribe it as “*/a*ter”.
 
 **Unknown number of characters**: In some cases, it is not possible to guess exactly how many characters are unclear. When transcribing this kind of labels we will represent these more generic gaps with the double square brackets signs “[]”. Going back to our previous example, if all we could read of the place name were the final characters “ter” and we had no idea about the number of the characters composing the first part of the name, we would transcribe the label as “[]ter”.
+
+**Spacing**
+TBC
 
 **Mistakes and incorrect text**
 To create reliable gold standard annotation while being philologically rigorous, it is important that no corrections are made during the transcription process. We can add clarifications in the comments field of the annotation interface, or let the disambiguation work to the links to external knowledge bases. Errors and other idiosyncrasies that we can find on the maps are actually very valuable pieces of information that can tell us a lot about place interpretation as well as the map making process itself.
