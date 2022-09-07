@@ -19,9 +19,9 @@ Text on maps appears in many different styles, sizes and orientations, making it
 
 In general, we recommend choosing **the simplest suitable tool** and avoid, for example, to use the polygon tool for very straightforward labels.
 
-When drawing the bounding polygons around the text, it is important that all characters are ***visible within the polygon***. 
+When drawing the bounding polygons around the text, it is important that all characters are ***visible within the polygon***. Consider zooming into the map during the drawing process to be sure that you are very close to the edges of the characters/numerals, but not on top of or passing through them.
 
-Pay special attention to longer letters (such as “f” or “p” and initials), and consider zooming into the map during the drawing process.
+Pay special attention to longer letters (such as “f” or “p” and initials).
 
 **Overlaps**: When the text on the map is particularly dense, it is likely that the polygons will slightly overlap, but that won’t create any problem. When possible, try to avoid including any element in the bounding polygon that is not the annotated text (like icons or other words), although we are aware that this is not always possible.
 
