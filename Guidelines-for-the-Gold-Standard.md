@@ -57,7 +57,7 @@ Especially when dealing with older maps, it is not uncommon that the text is par
 
 **Unknown number of characters**: In some cases, it is not possible to guess exactly how many characters are unclear. When transcribing this kind of labels we will represent these more generic gaps with the double square brackets signs “[ ]”. Going back to our previous example, if all we could read of the place name were the final characters “ter” and we had no idea about the number of the characters composing the first part of the name, we would transcribe the label as “[ ]ter”.
 
-*If you feel confident* in guessing what character/numeral should be inside the brackets, insert this within the brackets.
+If you feel confident in guessing what character/numeral should be inside the brackets, insert this within the brackets. To go back to our example, if you believe that the place name partly obscured on the map is indeed called Salter (and have found reliable attestation that support your hypothesis) you can transcribe the place name as [Sal]ter.
 
 **Spacing**
 TBC
@@ -66,9 +66,10 @@ TBC
 To create reliable gold standard annotations while being philologically rigorous, it is important that no corrections are made during the transcription process. We can add clarifications in the comments field of the annotation interface. Errors and other idiosyncrasies that we find on the maps are actually very valuable pieces of information that can tell us a lot about place interpretation as well as the map making process itself.
 
 ### Transcribing outside the neatline
-The task of transcribing everything on each map includes all the text that is outside the neatline, and somehow not part of the representation of the place. This includes information about the cartographer, the printer, dates of publication, and various kinds of additional and complementary information. Text outside the neatline will be annotated following the same principles as those for the content inside the neatline. The words that make up a sentence outside the neatline don’t need to be grouped, unless they form a compound place name or a personal name: names with more than one word should be grouped.
+The task of transcribing everything on each map includes all the text that is outside the neatline, and somehow not part of the representation of the place. This kind of text may feature information about the cartographer, the printer, dates of publication, and so on. Text outside the neatline will be annotated following the same principles as those for the content inside the neatline. The words that make up a sentence outside the neatline don’t need to be grouped, unless they form a compound place name or a personal name: names with more than one word should be grouped.
 
 ### Abbreviations
+Abbreviated names need to be transcribed as they appear on the map. However, the comments field in the Recogito annotation pop-up can be used to add additional information, such as the expanded names.
 
 ## 3. LINKING TO EXTERNAL KNOWLEDGE BASES
 
@@ -76,10 +77,24 @@ The linking process during the annotation of text on maps is still very experime
 
 **Links to Open Street Map**: A name on the map may return multiple matches with OSM entities. For example, a street name may return positive matches with a OSM node that identifies the whole street, as well as one or more segments of its trajectory. Each of these matches would be correct, and there is not a preferable choice among them. For the creation of a useful gold standard, a link with OSM is good as long as it identifies a connection between the label on the map and something in the OSM library. It doesn’t matter which of the options is chosen and it is by no means necessary to link all the available correct ones.
 
-**Links to WikiData**: When dealing with historical maps it is important to account for the many changes that the landscape may have undergone and that are not necessarily recorded in a resource such as OSM that has no purpose in featuring information about the past of a place. For this reason, although OSM is a very rich and valuable resource, we felt the need to complement it with another dataset that may have more historical information and enable a more accurate representation of the chronological evolution of a place.
+**Links to WikiData**: When dealing with historical maps it is important to account for the many changes that the landscape may have undergone and that are not necessarily recorded in a resource such as OSM. For this reason, we felt the need to complement OSM with another dataset that may have more historical information and enable a more accurate representation of the chronological evolution of a place. For this purpose we chose wikidata, and created our library selected the entities categorised as "place" that fall within the boundary of our area of interest.
 
-It is exactly this temporal dimension that makes the matches between place names on the map and wikidata items sometimes not immediately apparent. Links between past location and modern entities, or modern location and past names and functions are not only considered correct but also encouraged. When wikidata has two matches for a place name on the map (for example an entity for a former military hospital and an entry for the boarding school it became after the war) both should be connected to the annotation.
+It is exactly the temporal dimension that makes some of the matches between place names on the map and wikidata not obvious and, prhaps, even more powerful. Links between past locations and modern places (especially buildings), or modern locations and past names and functions are not only considered correct but also encouraged. When wikidata shows two matches for a place on the map (for example an entity for a former military hospital and an entry for the boarding school it became after the war) both should be connected to the annotation. The statement we are making trough this link is not is not that the entry in wikidata perfectly identifies what is on the map, but that there an informative relationship between the two; a relationship that researchers may want to investigate further.
 
-## SEMANTIC TYPE TAGGING
+## 4. SEMANTIC TYPE TAGGING
 
-TBC
+Transcriptions need to be complemented by semantic tags, i.e. with selected words that identify a category. Creating tags in Recogito is very easy, just type a word in the “Add tag” area and then press the “enter” key to confirm. If you see the tag encased in a rectangle, then you have successfully added a tag to your annotation. 
+
+each annotation should have at least two tags.
+1. Type of label: the first tag should state the type of label that is annotated, if it is a unique name identifying a named entity (like the name of a hamlet or the name of a theatre) or a generic name that indicates a type of feature, such as "hospital" or "spring". In the first case, the tag "name" should be added, while in the second one the appropriate tag would be "type". For things that do not belong to either category, there is a third, more generic category called "otherText".
+
+2. Type of feature: the second tag should tell us something about the kind of feature that has been annotated. We have identified five macro categories, and we are in the process of gathering more data in order to refine our minimal taxonomy. These are the five categories you can choose from when tagging the annotations:
+area: for all county names, district names, cities, towns and hamlets. In general, this is the appropriate tag for any kind of administrative division.
+street: for all street and road names, but also squares, courtyards, crescents or, basically, anything that could be used as an address.
+building: for any built structure, rural or urban: palaces, hospitals, theatres, but also windmills or warehouses.
+natural: can be applied to all natural features, such as rivers, hills, mountains, creeks, bays and so on.
+other: we know that there are many, many things that do not fall in any of previous categories. If you feel like what you are annotating does not fit neatly in any of the four categories above, just tag it as “other”.
+
+3. Special tags: 
+
+
