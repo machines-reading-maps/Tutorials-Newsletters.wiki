@@ -23,12 +23,12 @@ When drawing the bounding polygons around the text, it is important that all cha
 
 Pay special attention to longer letters (such as “f” or “p” and initials).
 
-**Overlaps**: When the text on the map is particularly dense, it is likely that the polygons will slightly overlap, but that is OK. When possible, try to avoid including any element in the bounding polygon that is not the annotated text (like icons, building outlines, or other words), although we are aware that this is not always possible.
+**Overlaps**: When the text on the map is particularly dense, it is likely that the polygons will slightly overlap, but that won't affect the quality of the annotation. When possible, try to avoid including any element in the bounding polygon that is not the annotated text (like icons, building outlines, or other words), although we are aware that this is not always possible.
 
 ### How many polygons? 
 Maps feature different kinds of longer text such as compound names or additional information (distance, height, capacity, etc.). We want to be able to capture the relationship between these related components, while, at the same time, creating useful and precise data for evaluating the model.
 
-**Compound labels and grouping**: for compound labels we create one separate polygon for each word (including short words, abbreviations, or digits). All components of the same label are then recorded as part of a single entity through the grouping function. You can read more about how grouping works *here*. We use the numbered group option, so that we know the order of the words in a multi-word label. 
+**Compound labels and grouping**: for compound labels we create one separate polygon for each word (including short words, abbreviations, or digits). All components of the same label are then recorded as part of a single unit through the grouping function. You can read more about how grouping works at the end of [this page](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface) of our wiki. We use the numbered group option, so that we know the order of the words in a multi-word label. 
 
 We apply the same principle when there is any other extra text attached to a place name, for example the height of a mountain or the capacity of a theatre. Each word is enclosed in a bounding polygon, and then they are all grouped together and ordered. 
 
