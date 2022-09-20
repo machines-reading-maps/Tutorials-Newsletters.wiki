@@ -96,5 +96,7 @@ natural: can be applied to all natural features, such as rivers, hills, mountain
 other: we know that there are many, many things that do not fall in any of previous categories. If you feel like what you are annotating does not fit neatly in any of the four categories above, just tag it as “other”.
 
 3. Special tags: 
+You can add extra tags to focus on a particular research question. In our case study, we are interested in text outside the neatline and we mark it with the tag "outsideN".
 
+4. Numerals?
 
