@@ -3,13 +3,13 @@ As part of the Machines Reading Maps workflow, we need gold standard annotations
 
 To increase transparency and reproducibility of our work, we are sharing the annotation guidelines that we followed. They were elaborated to meet different needs in our multidisciplinary research: test and improve the machine learning pipeline and produce meaningful data from maps for humanities research.
 
-These guidelines are not prescriptive. If you are interested in reusing our tool, you are free to follow a set of guidelines that is specific to your research goals. On the other hand, we think that sharing our annotation methodology can help other researchers to find their own approach, while also providing documentation for our workflow.
+These guidelines are not prescriptive. If you are interested in reusing our tools, you are free to follow a set of guidelines that is specific to your research goals. On the other hand, we think that sharing our annotation methodology can help other researchers to find their own approach, while also providing documentation for our workflow.
 
 These guidelines will follow the three main steps of the annotation process: creating bounding polygons, transcribing the text, and linking it to external knowledge bases.
 
 ## 1. DRAWING BOUNDING POLYGONS
 
-Text on maps appears in many different styles, sizes and orientations, making it sometimes challenging to create bounding polygons. For this reason, Recogito offers a suite of annotation tools that are designed specifically for text on maps. You can find out more about each of the tools in our wiki. Here, we will focus on three main options, and their related tools.
+Text on maps appears in many different styles, sizes and orientations, making it sometimes challenging to create bounding polygons. For this reason, Recogito offers a suite of annotation tools that are designed specifically for text on maps. You can find out more about each of the tools [in our wiki](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Document-view-and-annotation-tools). In this document, we will focus on three main annotation options:
 
 **Text aligned horizontally**: if the text looks fairly straight, a good option is the basic rectangular annotation. It will enable you to create a bounding rectangle quickly and easily, but it won’t be possible to change the orientation.
 
