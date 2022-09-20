@@ -5,7 +5,7 @@ To increase transparency and reproducibility of our work, we are sharing the ann
 
 These guidelines are not prescriptive. If you are interested in reusing our tools, you are free to follow a set of guidelines that is specific to your research goals. On the other hand, we think that sharing our annotation methodology can help other researchers to find their own approach, while also providing documentation for our workflow.
 
-These guidelines will follow the three main steps of the annotation process: creating bounding polygons, transcribing the text, and linking it to external knowledge bases.
+These guidelines will follow the four main steps of the annotation process: creating bounding polygons, transcribing the text, linking to external knowledge bases, and semantic types tagging.
 
 ## 1. DRAWING BOUNDING POLYGONS
 
