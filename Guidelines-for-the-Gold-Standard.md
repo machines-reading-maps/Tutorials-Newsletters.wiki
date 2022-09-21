@@ -34,9 +34,9 @@ We apply the same principle when there is any other extra text attached to a pla
 
 **Punctuation**: Signs such as parentheses, dots, or commas are included with the word that they relate to. Do not annotate them separately.
 
-![spacing](https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/spacing_grouping.png)
-
 **Text with large spacing**: Some words on maps are printed with a large gap between characters. This is usually the case for names of regions or counties that describe a large area of the map. When annotating these labels, for the purpose of evaluating and improving mapKurator performance, it is better to encase each character in a single polygon, and then group those characters together as a word. As a general rule, we annotate map text in this way when the space between characters is larger than the size of the characters themselves.
+
+![spacing](https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/spacing_grouping.png)
 
 When the names with large spacing are also compound, they need a little extra element during the annotation process that is detailed below, when discussing transcriptions.
 
@@ -73,30 +73,34 @@ Abbreviated names need to be transcribed as they appear on the map. However, the
 
 ## 3. LINKING TO EXTERNAL KNOWLEDGE BASES
 
-The linking process during the annotation of text on maps is still very experimental, and we are in the process of refining our guidelines around this step of the gold standard creation workflow. Different approaches are required by the different nature of each KB. Here follows a work in progress version of our guidelines that accounts for the two main external data sources that we employed during the manual annotation for the gold standard: WikiData (WD) and OpenStreetMap (OSM).
+The linking process during the annotation of text on maps is still very experimental, and we are in the process of refining our guidelines around this step of the gold standard creation workflow. Different approaches are required by the different nature of each KB. Here follows a work in progress version of our guidelines that accounts for the two main external data sources that we employ during the manual annotation for the gold standard: WikiData (WD) and OpenStreetMap (OSM).
 
 **Links to Open Street Map**: A name on the map may return multiple matches with OSM entities. For example, a street name may return positive matches with a OSM node that identifies the whole street, as well as one or more segments of its trajectory. Each of these matches would be correct, and there is not a preferable choice among them. For the creation of a useful gold standard, a link with OSM is good as long as it identifies a connection between the label on the map and something in the OSM library. It doesn’t matter which of the options is chosen and it is by no means necessary to link all the available correct ones.
 
-**Links to WikiData**: When dealing with historical maps it is important to account for the many changes that the landscape may have undergone and that are not necessarily recorded in a resource such as OSM. For this reason, we felt the need to complement OSM with another dataset that may have more historical information and enable a more accurate representation of the chronological evolution of a place. For this purpose we chose wikidata, and created our library selected the entities categorised as "place" that fall within the boundary of our area of interest.
+**Links to WikiData**: When dealing with historical maps it is important to account for the many changes that the landscape may have undergone. For this reason, we felt the need to complement OSM with another dataset that may have more historical information and enable a more accurate representation of the chronological evolution of a place. For this purpose we chose wikidata, and created a library selecting the entities categorised as "place" that fall within the boundary of our area of interest.
 
-It is exactly the temporal dimension that makes some of the matches between place names on the map and wikidata not obvious and, prhaps, even more powerful. Links between past locations and modern places (especially buildings), or modern locations and past names and functions are not only considered correct but also encouraged. When wikidata shows two matches for a place on the map (for example an entity for a former military hospital and an entry for the boarding school it became after the war) both should be connected to the annotation. The statement we are making trough this link is not is not that the entry in wikidata perfectly identifies what is on the map, but that there an informative relationship between the two; a relationship that researchers may want to investigate further.
+It is exactly the temporal dimension that makes some of the matches between place names on the map and wikidata not obvious and, perhaps, even more powerful. Links between past locations and modern places (especially buildings), or modern locations and past names and functions are not only considered correct but also encouraged. When wikidata shows two matches for a place on the map (for example an entry for a former military hospital and an entry for the boarding school it became after the war) both should be connected to the annotation. The statement we are making trough this link is not that the entry in wikidata perfectly identifies what is on the map, but that there is an informative relationship between the two; a relationship that researchers may want to investigate further.
 
 ## 4. SEMANTIC TYPE TAGGING
 
-Transcriptions need to be complemented by semantic tags, i.e. with selected words that identify a category. Creating tags in Recogito is very easy, just type a word in the “Add tag” area and then press the “enter” key to confirm. If you see the tag encased in a rectangle, then you have successfully added a tag to your annotation. 
+Transcriptions need to be complemented by semantic tags, i.e. selected words that identify a category. Creating tags in Recogito is very easy, just type a word in the “Add tag” area and then press the “enter” key to confirm. If you see the tag encased in a rectangle, a tag has been successfully added. 
 
-each annotation should have at least two tags.
+Ideally, each annotation should state the type of map feature it identifies. The three categories that appear in the Recogito annotation interface are discussed on [this section of our wiki](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface). However, for this project we are annotating exclusively one kind of feature, i.e. labels. This initial focus makes it redundant to categorise each annotation as "label", while it would be useful if we were also annotating entities and symbols.
+
+Each annotation should have at least two tags.
 1. Type of label: the first tag should state the type of label that is annotated, if it is a unique name identifying a named entity (like the name of a hamlet or the name of a theatre) or a generic name that indicates a type of feature, such as "hospital" or "spring". In the first case, the tag "name" should be added, while in the second one the appropriate tag would be "type". For things that do not belong to either category, there is a third, more generic category called "otherText".
 
-2. Type of feature: the second tag should tell us something about the kind of feature that has been annotated. We have identified five macro categories, and we are in the process of gathering more data in order to refine our minimal taxonomy. These are the five categories you can choose from when tagging the annotations:
+2. Type of feature: the second tag should tell us something about the kind of feature that has been annotated. We have identified five macro categories, and we are in the process of gathering more data in order to refine our minimal taxonomy.
 area: for all county names, district names, cities, towns and hamlets. In general, this is the appropriate tag for any kind of administrative division.
 street: for all street and road names, but also squares, courtyards, crescents or, basically, anything that could be used as an address.
 building: for any built structure, rural or urban: palaces, hospitals, theatres, but also windmills or warehouses.
 natural: can be applied to all natural features, such as rivers, hills, mountains, creeks, bays and so on.
-other: we know that there are many, many things that do not fall in any of previous categories. If you feel like what you are annotating does not fit neatly in any of the four categories above, just tag it as “other”.
+other: for all the cases that do not belong to any of the previous four categories.
+
+Annotations can be belong to more than one category. A label with the name of a bridge, for example, could be tagged as "street" and well as "building". Annotators could choose one or the other, depending on context, or use them both.
 
 3. Special tags: 
-You can add extra tags to focus on a particular research question. In our case study, we are interested in text outside the neatline and we mark it with the tag "outsideN".
+Extra tags can be added to focus on a particular research question. In our case study, we wanted to highlight text outside the neatline, and we marked it with the tag "outsideN".
 
 4. Numerals?
 
