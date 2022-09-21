@@ -107,7 +107,11 @@ NB: Tags must be added separately for each word in a group.
 Ideally, each annotation should state the type of map feature it identifies. The three categories that appear in the Recogito annotation interface are discussed on [this section of our wiki](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface). However, for this project we are annotating exclusively one kind of feature, i.e. labels. This initial focus makes it redundant to categorise each annotation as "label", while it would be useful if we were also annotating entities and symbols.
 
 Each annotation should have at least two tags.
-1. Type of label: the first tag should state the type of label that is annotated, if it is a unique name identifying a named entity (like the name of a hamlet or the name of a theatre) or a generic name that indicates a type of feature, such as "hospital" or "spring". In the first case, the tag "name" should be added, while in the second one the appropriate tag would be "type". For things that do not belong to either category, there is a third, more generic category called "otherText".
+1. Type of label: the first tag should state the type of label that is annotated.
+a. name: if it is a unique name identifying a named entity (like the name of a hamlet or the name of a theatre)
+b. type: if it is a generic name that indicates a type of feature, such as "hospital" or "spring".
+c. numeral: if it is a number, like a postcode or the height of a mountain.
+d: otherText: if it does not belong to any of the previous categories.
 
 2. Type of feature: the second tag should tell us something about the kind of feature that has been annotated. We have identified five macro categories, and we are in the process of gathering more data in order to refine our minimal taxonomy.
 area: for all county names, district names, cities, towns and hamlets. In general, this is the appropriate tag for any kind of administrative division.
@@ -121,5 +125,4 @@ Annotations can be belong to more than one category. A label with the name of a 
 3. Special tags: 
 Extra tags can be added to focus on a particular research question. In our case study, we wanted to highlight text outside the neatline, and we marked it with the tag "outside".
 
-4. Numerals?
 
