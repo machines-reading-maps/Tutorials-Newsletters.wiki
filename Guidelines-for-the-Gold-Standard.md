@@ -102,5 +102,7 @@ Annotations can be belong to more than one category. A label with the name of a 
 3. Special tags: 
 Extra tags can be added to focus on a particular research question. In our case study, we wanted to highlight text outside the neatline, and we marked it with the tag "outsideN".
 
+If more words are grouped in a single label, tags need to be repeated for each of the component of the group.
+
 4. Numerals?
 
