@@ -6,14 +6,14 @@ Map text data can be collected in an annotation environment of your choice. Howe
 
 To support the Machine Learning methods being used on Machines Reading Maps, we need gold standard annotations created manually. To maximise their efficiency and reliability, it is important that the annotations we use in our project are created consistently, and at a very high standard.
 
-To increase transparency and reproducibility of our work, we are sharing the annotation guidelines that we followed. They were elaborated to meet different needs in our multidisciplinary research: test and improve the machine learning pipeline and produce meaningful data from maps for humanities research.
+To increase transparency and replicability of our work, we are sharing the annotation guidelines that we followed. They were elaborated to meet different needs in our multidisciplinary research: to test and improve machine learning models and to produce meaningful data from maps for humanities research.
 
 Decisions about best practices for annotation are therefore based on a combination of factors:
 1. Attentive to accurate transcription of historical text.
 2. Reuses established text annotation practices where possible.
 4. Accounts for computer vision task requirements.
 
-These guidelines are not prescriptive. If you are interested in reusing our tools, you are free to follow a set of guidelines specific to your research goals. On the other hand, these guidelines provide an example of how to bridge the concerns of computer vision and information retrieval communities with those of the humanities or other domains.
+These guidelines are not (necessarily) prescriptive. If you are interested in reusing our tools, you are free to follow a set of guidelines specific to your research goals. On the other hand, these guidelines provide an example of how to bridge the concerns of computer vision and information retrieval communities with those of the humanities or other domains.
 we think that sharing our annotation methodology can help other researchers to find their own approach to computational research with historical maps, while also providing documentation for how we collected gold standard data specific to our experiments and map collections.
 
 These guidelines will follow the four main steps of the annotation process, which mirror the different computational tasks in the Machines Reading Maps method: 
@@ -48,13 +48,13 @@ Maps feature different kinds of longer text such as compound names or additional
 
 We apply the same principle when there is any other extra text attached to a place name, for example the height of a mountain or the capacity of a theatre. Each word is enclosed in a bounding polygon, and then they are all grouped together and ordered. 
 
-**Punctuation**: Signs such as parentheses, dots, or commas are included with the word that they relate to. Do not annotate them separately.
+**Punctuation**: Signs such as parentheses, dots, or commas should be included with the word that they relate to. Do not annotate them separately.
 
-**Text with large spacing**: Some words on maps are printed with a large gap between characters. This is usually the case for names of regions or counties that describe a large area of the map. When annotating these labels, for the purpose of evaluating and improving mapKurator performance, it is better to encase each character in a single polygon, and then group those characters together as a word. As a general rule, we annotate map text in this way when the space between characters is larger than the size of the characters themselves.
+**Text with large spacing**: Some words on maps are printed with a large gap between characters. This is usually the case for names of regions or counties that describe a large area of the map. When annotating these labels, for the purpose of evaluating and improving machine learning model performance, it is better to encase each character in a single polygon, and then group those characters together as a word. As a general rule, we annotate map text in this way when the space between characters is larger than the size of the characters themselves.
 
 ![spacing](https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/spacing_grouping.png)
 
-When the names with large spacing are also compound, they need a little extra element during the annotation process that is detailed below, when discussing transcriptions.
+When the names with large spacing are also compound, they need a little extra element during the annotation process that is detailed in the "transcribing" section below.
 
 
 ## 2. TRANSCRIBING THE TEXT
@@ -71,7 +71,7 @@ Especially when dealing with older maps, it is not uncommon that the text is par
 
 **Known number of characters**: When a word on the map has any number of characters that are missing or illegible, we substitute each of them in the transcription with the sign “#”. So, for example, if a place name could be either “falter” or “salter” we will transcribe is as “#alter”. If the third character could be either an “i” or an “l” we’ll transcribe it as “#a#ter”.
 
-**Unknown number of characters**: In some cases, it is not possible to guess exactly how many characters are unclear. When transcribing this kind of labels we will represent these more generic gaps with the double square brackets signs “[ ]”. Going back to our previous example, if all we could read of the place name were the final characters “ter” and we had no idea about the number of the characters composing the first part of the name, we would transcribe the label as “[ ]ter”.
+**Unknown number of characters**: In some cases, it is not possible to guess exactly how many characters are unclear. When transcribing this kind of label, we represent these more generic gaps with the double square brackets signs “[ ]”. Going back to our previous example, if all we could read of the place name were the final characters “ter” and we had no idea about the number of the characters composing the first part of the name, we would transcribe the label as “[ ]ter”.
 
 If you feel confident in guessing what character/numeral should be inside the brackets, insert this within the brackets. To go back to our example, if you believe that the place name partly obscured on the map is indeed called Salter (and have found reliable attestation that support your hypothesis) you can transcribe the place name as [Sal]ter.
 
@@ -114,11 +114,12 @@ Each annotation should have at least two tags.
 * d: otherText: if it does not belong to any of the previous categories.
 
 2. Type of feature: the second tag should tell us something about the kind of feature that has been annotated. We have identified five macro categories, and we are in the process of gathering more data in order to refine our minimal taxonomy.
-area: for all county names, district names, cities, towns and hamlets. In general, this is the appropriate tag for any kind of administrative division.
-street: for all street and road names, but also squares, courtyards, crescents or, basically, anything that could be used as an address.
-building: for any built structure, rural or urban: palaces, hospitals, theatres, but also windmills or warehouses.
-natural: can be applied to all natural features, such as rivers, hills, mountains, creeks, bays and so on.
-other: for all the cases that do not belong to any of the previous four categories.
+
+**area**: for all county names, district names, cities, towns and hamlets. In general, this is the appropriate tag for any kind of administrative division.
+**street**: for all street and road names, but also squares, courtyards, crescents or, basically, anything that could be used as an address.
+**building**: for any built structure, rural or urban: palaces, hospitals, theatres, but also windmills or warehouses.
+**natural**: can be applied to all natural features, such as rivers, hills, mountains, creeks, bays and so on.
+**other**: for all the cases that do not belong to any of the previous four categories.
 
 Annotations can be belong to more than one category. A label with the name of a bridge, for example, could be tagged as "street" and well as "building". Annotators could choose one or the other, depending on context, or use them both.
 
