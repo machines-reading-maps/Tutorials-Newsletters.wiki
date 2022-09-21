@@ -1,11 +1,26 @@
-## Annotation Guidelines for the Gold Standard
-As part of the Machines Reading Maps workflow, we need gold standard annotations created manually. To maximise their efficiency and reliability, it is important that the annotations we use in our project are created consistently, and at a very high standard.
+## Introduction
+
+While there are conventions in several disciplines for annotating images and others for annotating texts, there is little overlap between the two. In these guidelines, we propose a method for annotating text on scanned map images for the purpose of collecting similarly structured datasets across one or many collections of maps.
+
+Map text data can be collected in an annotation environment of your choice. However, on Machines Reading Maps, we work with a map-specific version of the Recogito semantic annotation platform to support data collection. The main objective is to turn text on map images into structured data. 
+
+To support the Machine Learning methods being used on Machines Reading Maps, we need gold standard annotations created manually. To maximise their efficiency and reliability, it is important that the annotations we use in our project are created consistently, and at a very high standard.
 
 To increase transparency and reproducibility of our work, we are sharing the annotation guidelines that we followed. They were elaborated to meet different needs in our multidisciplinary research: test and improve the machine learning pipeline and produce meaningful data from maps for humanities research.
 
+Decisions about best practices for annotation are therefore based on a combination of factors:
+1. Attentiveness to accurate transcription of historical text.
+2. Reuse of established text annotation practices where possible.
+3. Utility for a broad user group interested in text on maps.
+
 These guidelines are not prescriptive. If you are interested in reusing our tools, you are free to follow a set of guidelines that is specific to your research goals. On the other hand, we think that sharing our annotation methodology can help other researchers to find their own approach, while also providing documentation for our workflow.
 
-These guidelines will follow the four main steps of the annotation process: creating bounding polygons, transcribing the text, linking to external knowledge bases, and semantic types tagging.
+These guidelines will follow the four main steps of the annotation process: 
+1. creating bounding polygons, 
+2. transcribing the text, 
+3. linking to external knowledge bases, 
+4. and semantic types tagging.
+
 
 ## 1. DRAWING BOUNDING POLYGONS
 
