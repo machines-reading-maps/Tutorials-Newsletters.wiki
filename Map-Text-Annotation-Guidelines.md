@@ -99,10 +99,11 @@ It is exactly the temporal dimension that makes some of the matches between plac
 
 ## 4. SEMANTIC TYPE TAGGING
 
-Transcriptions need to be complemented by semantic tags, i.e. selected words that identify a category. Creating tags in Recogito is very easy, just type a word in the “Add tag” area and then press the “enter” key to confirm. If you see the tag encased in a rectangle, a tag has been successfully added. 
+Transcriptions can be complemented by semantic tags, i.e. words that identify categories of interest to the annotator. (These might be types of things like streets or buildings, or they might represent more abstract concepts like graphical styles.) Creating tags in Recogito is very easy, just type a word in the “Add tag” area and then press the “enter” key to confirm. If you see the tag encased in a rectangle, a tag has been successfully added. 
 
 NB: Tags must be added separately for each word in a group.
 
+### Tags 
 Ideally, each annotation should state the type of map feature it identifies. The three categories that appear in the Recogito annotation interface are discussed on [this section of our wiki](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface). However, for this project we are annotating exclusively one kind of feature, i.e. labels. This initial focus makes it redundant to categorise each annotation as "label", while it would be useful if we were also annotating entities and symbols.
 
 Each annotation should have at least two tags.
