@@ -9,17 +9,18 @@ To support the Machine Learning methods being used on Machines Reading Maps, we 
 To increase transparency and reproducibility of our work, we are sharing the annotation guidelines that we followed. They were elaborated to meet different needs in our multidisciplinary research: test and improve the machine learning pipeline and produce meaningful data from maps for humanities research.
 
 Decisions about best practices for annotation are therefore based on a combination of factors:
-1. Attentiveness to accurate transcription of historical text.
-2. Reuse of established text annotation practices where possible.
-3. Utility for a broad user group interested in text on maps.
+1. Attentive to accurate transcription of historical text.
+2. Reuses established text annotation practices where possible.
+4. Accounts for computer vision task requirements.
 
-These guidelines are not prescriptive. If you are interested in reusing our tools, you are free to follow a set of guidelines that is specific to your research goals. On the other hand, we think that sharing our annotation methodology can help other researchers to find their own approach, while also providing documentation for our workflow.
+These guidelines are not prescriptive. If you are interested in reusing our tools, you are free to follow a set of guidelines specific to your research goals. On the other hand, these guidelines provide an example of how to bridge the concerns of computer vision and information retrieval communities with those of the humanities or other domains.
+we think that sharing our annotation methodology can help other researchers to find their own approach to computational research with historical maps, while also providing documentation for how we collected gold standard data specific to our experiments and map collections.
 
-These guidelines will follow the four main steps of the annotation process: 
+These guidelines will follow the four main steps of the annotation process, which mirror the different computational tasks in the Machines Reading Maps method: 
 1. creating bounding polygons, 
 2. transcribing the text, 
 3. linking to external knowledge bases, 
-4. and semantic types tagging.
+4. and semantic type tagging.
 
 
 ## 1. DRAWING BOUNDING POLYGONS
@@ -75,7 +76,7 @@ Especially when dealing with older maps, it is not uncommon that the text is par
 If you feel confident in guessing what character/numeral should be inside the brackets, insert this within the brackets. To go back to our example, if you believe that the place name partly obscured on the map is indeed called Salter (and have found reliable attestation that support your hypothesis) you can transcribe the place name as [Sal]ter.
 
 **Spacing**
-Generally, we suggest not to add blanc spaces after punctuation marks to make the transcription more legible. In case of single-word labels such as "Ch." (abbreviation of "Church") the transcription should stop with the dot. When annotating multi-word lables, the necessary separation between the different component of the label is achieved through the use of groups. So, for example, "St. Michael Church" will be annotated as three separate polygons—"St." "Michael" and "Church"—linked via the grouping feature. No space should be added in the transcription process. This suggestion proved functional with the corpora of maps we annotated for our project, but different maps may have different typographic conventions that require an alternative approach. 
+Generally, we suggest not to add blanc spaces after punctuation marks to make the transcription more legible. In case of single-word labels such as "Ch." (abbreviation of "Church") the transcription should stop with the dot. When annotating multi-word labels, the necessary separation between the different component of the label is achieved through the use of groups. So, for example, "St. Michael Church" will be annotated as three separate polygons—"St." "Michael" and "Church"—linked via the grouping feature. No space should be added in the transcription process. This suggestion proved functional with the corpora of maps we annotated for our project, but different maps may have different typographic conventions that require an alternative approach. 
 
 **Mistakes and incorrect text**
 To create reliable gold standard annotations while being philologically rigorous, it is important that no corrections are made during the transcription process. We can add clarifications in the comments field of the annotation interface. Errors and other idiosyncrasies that we find on the maps are actually very valuable pieces of information that can tell us a lot about place interpretation as well as the map making process itself.
