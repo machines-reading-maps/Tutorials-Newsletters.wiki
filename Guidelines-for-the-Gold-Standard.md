@@ -60,7 +60,7 @@ Especially when dealing with older maps, it is not uncommon that the text is par
 If you feel confident in guessing what character/numeral should be inside the brackets, insert this within the brackets. To go back to our example, if you believe that the place name partly obscured on the map is indeed called Salter (and have found reliable attestation that support your hypothesis) you can transcribe the place name as [Sal]ter.
 
 **Spacing**
-TBC
+Generally, we suggest not to add blanc spaces after punctuation marks to make the transcription more legible. In case of single-word labels such as "Ch." (abbreviation of "Church") the transcription should stop with the dot. When annotating multi-word lables, the necessary separation between the different component of the label is achieved through the use of groups. So, for example, "St. Michael Church" will be annotated as three separate polygons—"St." "Michael" and "Church"—linked via the grouping feature. No space should be added in the transcription process. This suggestion proved functional with the corpora of maps we annotated for our project, but different maps may have different typographic conventions that require an alternative approach. 
 
 **Mistakes and incorrect text**
 To create reliable gold standard annotations while being philologically rigorous, it is important that no corrections are made during the transcription process. We can add clarifications in the comments field of the annotation interface. Errors and other idiosyncrasies that we find on the maps are actually very valuable pieces of information that can tell us a lot about place interpretation as well as the map making process itself.
