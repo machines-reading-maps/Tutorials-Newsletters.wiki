@@ -40,10 +40,14 @@ When drawing the bounding polygons around the text, it is important that all cha
 Pay special attention to longer letters (such as “f” or “p” and initials).
 
 <p align="center">
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/CroppedNo.png" height="200"/><img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/CroppedYes.png" height="200"/>
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/Cropping.png" height="200"/>
 <p/>
 
 **Overlaps**: When the text on the map is particularly dense, it is likely that the polygons will slightly overlap, but that won't affect the quality of the annotation. When possible, try to avoid including any element in the bounding polygon that is not the annotated text (like icons, building outlines, or other words), although we are aware that this is not always possible.
+
+<p align="center">
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/OverlapGreen.png" height="200"/>
+<p/>
 
 ### How many polygons? 
 Maps feature different kinds of longer text such as compound names or additional information (distance, height, capacity, etc.). We want to be able to capture the relationship between these related components, while, at the same time, creating useful and precise data for evaluating the model.
