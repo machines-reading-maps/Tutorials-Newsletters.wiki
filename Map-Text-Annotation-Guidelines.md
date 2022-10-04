@@ -111,15 +111,15 @@ Each annotation should have at least two tags.
 * a. name: if it is a unique name identifying a named entity (like the name of a hamlet or the name of a theatre)
 * b. type: if it is a generic name that indicates a type of feature, such as "hospital" or "spring".
 * c. numeral: if it is a number, like a postcode or the height of a mountain.
-* d: otherText: if it does not belong to any of the previous categories.
+* d. otherText: if it does not belong to any of the previous categories.
 
 2. Type of feature: the second tag should tell us something about the kind of feature that has been annotated. We have identified five macro categories, and we are in the process of gathering more data in order to refine our minimal taxonomy.
 
-**area**: for all county names, district names, cities, towns and hamlets. In general, this is the appropriate tag for any kind of administrative division.
-**street**: for all street and road names, but also squares, courtyards, crescents or, basically, anything that could be used as an address.
-**building**: for any built structure, rural or urban: palaces, hospitals, theatres, but also windmills or warehouses.
-**natural**: can be applied to all natural features, such as rivers, hills, mountains, creeks, bays and so on.
-**other**: for all the cases that do not belong to any of the previous four categories.
+* area: for all county names, district names, cities, towns and hamlets. In general, this is the appropriate tag for any kind of administrative division.
+* a. street: for all street and road names, but also squares, courtyards, crescents or, basically, anything that could be used as an address.
+* b. building: for any built structure, rural or urban: palaces, hospitals, theatres, but also windmills or warehouses.
+* c. natural: can be applied to all natural features, such as rivers, hills, mountains, creeks, bays and so on.
+* d. for all the cases that do not belong to any of the previous four categories.
 
 Annotations can be belong to more than one category. A label with the name of a bridge, for example, could be tagged as "street" and well as "building". Annotators could choose one or the other, depending on context, or use them both.
 
