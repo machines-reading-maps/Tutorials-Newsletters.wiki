@@ -115,11 +115,11 @@ Each annotation should have at least two tags.
 
 2. Type of feature: the second tag should tell us something about the kind of feature that has been annotated. We have identified five macro categories, and we are in the process of gathering more data in order to refine our minimal taxonomy.
 
-* area: for all county names, district names, cities, towns and hamlets. In general, this is the appropriate tag for any kind of administrative division.
-* a. street: for all street and road names, but also squares, courtyards, crescents or, basically, anything that could be used as an address.
-* b. building: for any built structure, rural or urban: palaces, hospitals, theatres, but also windmills or warehouses.
-* c. natural: can be applied to all natural features, such as rivers, hills, mountains, creeks, bays and so on.
-* d. for all the cases that do not belong to any of the previous four categories.
+* a. area: for all county names, district names, cities, towns and hamlets. In general, this is the appropriate tag for any kind of administrative division.
+* b. street: for all street and road names, but also squares, courtyards, crescents or, basically, anything that could be used as an address.
+* c. building: for any built structure, rural or urban: palaces, hospitals, theatres, but also windmills or warehouses.
+* d. natural: can be applied to all natural features, such as rivers, hills, mountains, creeks, bays and so on.
+* e. other: for all the cases that do not belong to any of the previous four categories.
 
 Annotations can be belong to more than one category. A label with the name of a bridge, for example, could be tagged as "street" and well as "building". Annotators could choose one or the other, depending on context, or use them both.
 
