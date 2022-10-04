@@ -40,7 +40,7 @@ When drawing the bounding polygons around the text, it is important that all cha
 Pay special attention to longer letters (such as “f” or “p” and initials).
 
 <p align="center">
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/CroppedNo.png" width="300"/><img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/CroppedYes.png" width="300"/>
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/CroppedNo.png" height="200"/><img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/CroppedYes.png" height="200"/>
 <p/>
 
 **Overlaps**: When the text on the map is particularly dense, it is likely that the polygons will slightly overlap, but that won't affect the quality of the annotation. When possible, try to avoid including any element in the bounding polygon that is not the annotated text (like icons, building outlines, or other words), although we are aware that this is not always possible.
