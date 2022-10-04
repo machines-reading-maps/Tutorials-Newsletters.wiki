@@ -25,13 +25,13 @@ These guidelines will follow the four main steps of the annotation process, whic
 
 ## 1. DRAWING BOUNDING POLYGONS
 
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/StraightBox4.gif" align="right" height="280">Text on maps appears in many different styles, sizes and orientations, making it sometimes challenging to create bounding polygons. For this reason, Recogito offers a suite of annotation tools that are designed specifically for text on maps. You can find out more about each of the tools [in our wiki](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Document-view-and-annotation-tools). In this document, we will focus on three main annotation options:
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/StraightBox4.gif" align="right" height="240">Text on maps appears in many different styles, sizes and orientations, making it sometimes challenging to create bounding polygons. For this reason, Recogito offers a suite of annotation tools that are designed specifically for text on maps. You can find out more about each of the tools [in our wiki](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Document-view-and-annotation-tools). In this document, we will focus on three main annotation options:
 
-**Text aligned horizontally**: if the text looks fairly straight, a good option is the basic rectangular annotation. It will enable you to create a bounding rectangle quickly and easily, but it won’t be possible to change the orientation.
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/TiltedBox2.gif" align="right" height="240">**Text aligned horizontally**: if the text looks fairly straight, a good option is the basic rectangular annotation. It will enable you to create a bounding rectangle quickly and easily, but it won’t be possible to change the orientation.
 
 **Text with a different orientation**: if the text is still on a straight line but it has a different orientation, you can take advantage of the tilted box, which enables you to draw boxes with any orientation.
 
-**Complex shapes**: These two tools will be suitable for the majority of bounding polygons on most maps. However, there will be cases in which the words on the map have been arranged in a more complex way, to follow the course of a river or of a street, for example. In these cases, the best choice is to use the polygon tool that allows you to draw a bespoke bounding polygon, drawing each of its points/vertices.
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/polygonBox.gif" align="right" height="240">**Complex shapes**: These two tools will be suitable for the majority of bounding polygons on most maps. However, there will be cases in which the words on the map have been arranged in a more complex way, to follow the course of a river or of a street, for example. In these cases, the best choice is to use the polygon tool that allows you to draw a bespoke bounding polygon, drawing each of its points/vertices.
 
 In general, we recommend choosing **the simplest suitable tool** and avoid, for example, to use the polygon tool for very straightforward labels.
 
