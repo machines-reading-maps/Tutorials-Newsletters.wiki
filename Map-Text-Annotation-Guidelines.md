@@ -52,11 +52,19 @@ Pay special attention to longer letters (such as “f” or “p” and initials
 ### How many polygons? 
 Maps feature different kinds of longer text such as compound names or additional information (distance, height, capacity, etc.). We want to be able to capture the relationship between these related components, while, at the same time, creating useful and precise data for evaluating the model.
 
-**Compound labels and grouping**: for compound labels we create one separate polygon for each word (including short words, abbreviations, or digits). All components of the same label are then recorded as part of a single unit through the grouping function. You can read more about how grouping works at the end of [this page](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface) of our wiki. We use the numbered group option, so that we know the order of the words in a multi-word label. 
+**Compound labels and grouping**: for compound labels we create one separate polygon for each word (including short words, abbreviations, or digits). All components of the same label are then recorded as part of a single unit through the grouping function. You can read more about how grouping works at the end of [this page](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface) of our wiki. We use the numbered group option, so that we know the order of the words in a multi-word label.
 
-We apply the same principle when there is any other extra text attached to a place name, for example the height of a mountain or the capacity of a theatre. Each word is enclosed in a bounding polygon, and then they are all grouped together and ordered. 
+<p align="center">
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/grouping.png" height="200"/>
+<p/>
+
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/extra_word.png" align="left" height="220">We apply the same principle when there is any other extra text attached to a place name, for example the height of a mountain or the capacity of a theatre. Each word is enclosed in a bounding polygon, and then they are all grouped together and ordered. 
 
 **Punctuation**: Signs such as parentheses, dots, or commas should be included with the word that they relate to. Do not annotate them separately.
+
+<p align="center">
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/punctuation.png" height="200"/>
+<p/>
 
 **Text with large spacing**: Some words on maps are printed with a large gap between characters. This is usually the case for names of regions or counties that describe a large area of the map. When annotating these labels, for the purpose of evaluating and improving machine learning model performance, it is better to encase each character in a single polygon, and then group those characters together as a word. As a general rule, we annotate map text in this way when the space between characters is larger than the size of the characters themselves.
 
