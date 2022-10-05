@@ -58,18 +58,18 @@ Maps feature different kinds of longer text such as compound names or additional
 <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/grouping.png" height="200"/>
 <p/>
 
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/extra_word.png" align="left" height="180">We apply the same principle when there is any other extra text attached to a place name, for example the height of a mountain or the capacity of a theatre. Each word is enclosed in a bounding polygon, and then they are all grouped together and ordered. 
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/extra_word.png" align="left" height="150">We apply the same principle when there is any other extra text attached to a place name, for example the height of a mountain or the capacity of a theatre. Each word is enclosed in a bounding polygon, and then they are all grouped together and ordered. 
 
 **Punctuation**: Signs such as parentheses, dots, or commas should be included with the word that they relate to. Do not annotate them separately.
 
 <p align="center">
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/punctuation.png" height="200"/>
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/punctuation.png" height="180"/>
 <p/>
 
 **Text with large spacing**: Some words on maps are printed with a large gap between characters. This is usually the case for names of regions or counties that describe a large area of the map. When annotating these labels, for the purpose of evaluating and improving machine learning model performance, it is better to encase each character in a single polygon, and then group those characters together as a word. As a general rule, we annotate map text in this way when the space between characters is larger than the size of the characters themselves.
 
 <p align="center">
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/spacing.png" height="200"/>
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/spacing.png" height="160"/>
 <p/>
 
 When the names with large spacing are also compound, they need a little extra element during the annotation process that is detailed in the "transcribing" section below.
