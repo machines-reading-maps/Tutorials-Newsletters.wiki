@@ -95,9 +95,9 @@ Especially when dealing with older maps, it is not uncommon that the text is par
 <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/unclear_known03.png" height="300"/>
 <p/>
 
-Unknown number of characters**: In some cases, it is not possible to guess exactly how many characters compose the unclear word. When transcribing this kind of label, we represent these more generic gaps with the double square brackets signs “[ ]”. 
+**Unknown number of characters**: In some cases, it is not possible to guess exactly how many characters compose the unclear word. When transcribing this kind of label, we represent these more generic gaps with the double square brackets signs “[ ]”. 
 
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/unclear_unknown02.png" align="left" height="420">**In this second example, it is relatively easy to decipher the first part of the place name ("Tay"), but the second half looks more problematic, and it is difficult to guess how many characters follow. We would then transcribe it as "Tay[ ]".
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/unclear_unknown02.png" align="left" height="420">In this second example, it is relatively easy to decipher the first part of the place name ("Tay"), but the second half looks more problematic, and it is difficult to guess how many characters follow. We would then transcribe it as "Tay[ ]".
 
 If you feel confident in guessing what characters/numerals are hard to read (because of additional research or expert knowledge of the area), you can type your educated guess within the brackets, instead of the blank space. To go back to our example, if you believe that the place name partly obscured on the map reads Taylor's, you can transcribe the place name as Tay[lor's].
 
