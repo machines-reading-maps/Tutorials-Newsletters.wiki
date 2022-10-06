@@ -83,7 +83,7 @@ We transcribe the text exactly as it appear on the map. That includes abbreviati
 Ideally, when annotating this kind of map text, we would group the characters from each word first, and then create a higher-level group to link the words together, as we do with the regular compound labels. However, this function is not available yet in the current interface, so we need a suitable workaround. The issue is representing the space between words that disappears when all characters of a compound name are grouped together (like the space between “Saint” and “Louis” in our example). That space is crucial for the model to correctly identify the letters S A N T L O U I S and understand that it is a name made up of two separate, but linked, words. To record that space, we add a “_” sign to represent the separation between words. The sign is arbitrary, but needs to be used consistently. 
 
 <p align="center">
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/underscore.png" height="160"/>
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/underscore.png" height="140"/>
 <p/>
 
 ### Transcribing incomplete or unclear text
@@ -92,10 +92,12 @@ Especially when dealing with older maps, it is not uncommon that the text is par
 **Known number of characters**: When a word on the map has any number of characters that are missing or illegible, we substitute each of them in the transcription with the sign “#”. So, for example, in the map that we have selected, the annotated place name is hard to read, and the first character could easily be either a "V" or a "Y". In this case we would transcribe the place name as #ISALIA. For the purpose of these guidelines, we have also obscured the second character of the place name. If we were unable to clearly detect the first two characters of the place name, this time we would transcribe it as ##SALIA. Illegible characters can be in any position of the word, not necessarily at the beginning. As long as the total number of characters is known, you can substitute any unreadable or uncertain character with the symbol #.
 
 <p align="center">
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/unclear_known03.png" height="200"/>
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/unclear_known03.png" height="300"/>
 <p/>
 
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/unclear_unknown02.png" align="left" height="450">**Unknown number of characters**: In some cases, it is not possible to guess exactly how many characters compose the unclear word. When transcribing this kind of label, we represent these more generic gaps with the double square brackets signs “[ ]”. In this second example, it is relatively easy to decipher the first part of the place name ("Tay"), but the second half looks more problematic, and it is difficult to guess how many characters follow. We would then transcribe it as "Tay[ ]".
+Unknown number of characters**: In some cases, it is not possible to guess exactly how many characters compose the unclear word. When transcribing this kind of label, we represent these more generic gaps with the double square brackets signs “[ ]”. 
+
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/unclear_unknown02.png" align="left" height="420">**In this second example, it is relatively easy to decipher the first part of the place name ("Tay"), but the second half looks more problematic, and it is difficult to guess how many characters follow. We would then transcribe it as "Tay[ ]".
 
 If you feel confident in guessing what characters/numerals are hard to read (because of additional research or expert knowledge of the area), you can type your educated guess within the brackets, instead of the blank space. To go back to our example, if you believe that the place name partly obscured on the map reads Taylor's, you can transcribe the place name as Tay[lor's].
 
