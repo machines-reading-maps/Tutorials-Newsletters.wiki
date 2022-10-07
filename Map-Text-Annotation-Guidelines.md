@@ -150,6 +150,6 @@ Each annotation should have at least two tags.
 Annotations can be belong to more than one category. A label with the name of a bridge, for example, could be tagged as "street" and well as "building". Annotators could choose one or the other, depending on context, or use them both.
 
 3. Special tags: 
-Extra tags can be added to focus on a particular research question. In our case study, we wanted to highlight text that does not pertain to the description of place, i.e. it's not about the object (city, state, landscape, and so on) that the map wants to depict and represent, but it is about the map itself as a piece of cultural heritage. These kind of text include, for example, the words outside the neatline that indicates the name of the printer or the cartographer, indexes, references to the series the map belongs to, or even information related to provenance such as a library stamp.
+Extra tags can be added to focus on a particular research question. In our case study, we want to highlight text that does not pertain to the description of place, i.e. it's not about the object (city, state, landscape, and so on) that the map wants to depict and represent, but it is about the map itself as a cultural object. These kind of text include, for example, the name of the printer or the cartographer, indexes, page numbers, library stamps, and even handwritten annotations. To highlight this information, we use the tag "meta".
 
 
