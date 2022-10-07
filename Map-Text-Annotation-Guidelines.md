@@ -29,6 +29,7 @@ These guidelines will follow the four main steps of the annotation process, whic
 
 **Text aligned horizontally**: if the text looks fairly straight, a good option is the basic rectangular annotation. It will enable you to create a bounding rectangle quickly and easily, but it won’t be possible to change the orientation.
 <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/TiltedBox2.gif" align="right" height="220">
+
 **Text with a different orientation**: if the text is still on a straight line but it has a different orientation, you can take advantage of the tilted box, which enables you to draw boxes with any orientation.
 
 **Complex shapes**: These two tools will be suitable for the majority of bounding polygons on most maps. However, there will be cases in which the words on the map have been arranged in a more complex way, to follow the course of a river or a street, for example. <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/polygonBox.gif" align="right" height="220">In these cases, the best choice is to use the polygon tool that allows you to draw a bespoke bounding polygon, drawing each of its points/vertices.
@@ -111,11 +112,11 @@ To create reliable gold standard annotations while being philologically rigorous
 The task of transcribing everything on each map includes all the text that is outside the neatline, and somehow not part of the representation of the place. This kind of text may feature information about the cartographer, the printer, dates of publication, and so on. Text outside the neatline will be annotated following the same principles as those for the content inside the neatline. The words that make up a sentence outside the neatline don’t need to be grouped, unless they form a compound place name or a personal name: names with more than one word should be grouped.
 
 ### Abbreviations
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/abbreviations.png" align="right" height="280">Abbreviated names need to be transcribed as they appear on the map. However, the comments field in the Recogito annotation pop-up can be used to add additional information, such as the expanded names.
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/abbreviations.png" align="right" height="180">Abbreviated names need to be transcribed as they appear on the map. However, the comments field in the Recogito annotation pop-up can be used to add additional information, such as the expanded names.
 
 ## 3. LINKING TO EXTERNAL KNOWLEDGE BASES (KBs)
 
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/geoTag02.png" align="left" height="350">The linking process during the annotation of text on maps is still very experimental, and different approaches are required by the different nature of each KB. These guidelines will only discuss entity linking using a subset of WikiData, which is the knowledge base we have decided to test in this context. Linking to other KBs such as historical gazetteers or Open Street Map is possible, but it is not part of the gold standard for this stage of the project.
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/geoTag02.png" align="left" height="250">The linking process during the annotation of text on maps is still very experimental, and different approaches are required by the different nature of each KB. These guidelines will only discuss entity linking using a subset of WikiData, which is the knowledge base we have decided to test in this context. Linking to other KBs such as historical gazetteers or Open Street Map is possible, but it is not part of the gold standard for this stage of the project.
 
 **Links to WikiData**: When dealing with historical maps it is important to account for the many changes that the landscape may have undergone. For this purpose we have chosen WikiData as our KB, and created a library selecting the entities categorised as "place" that fall within the boundary of our area of interest. Unlike other resources that exclusively feature very recent data, WikiData accounts, at least partially, for entities that may have disappeared, moved, or undergone transformation.
 
@@ -127,7 +128,7 @@ WikiData is implemented by volunteers and it is not a consistent and systematic 
 
 Transcriptions can be complemented by semantic tags, i.e. words that identify categories of interest to the annotator. (These might be types of things like streets or buildings, or they might represent more abstract concepts like graphical styles.) Creating tags in Recogito is very easy, just type a word in the “Add tag” area and then press the “enter” key to confirm. If you see the tag encased in a rectangle, a tag has been successfully added. 
 
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/tags_examples01" align="right" width="250">NB: Tags must be added separately for each word in a group.
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/tags_examples01.png" align="right" width="250">NB: Tags must be added separately for each word in a group.
 
 ### Tags 
 Ideally, each annotation should state the type of map feature it identifies. The three categories that appear in the Recogito annotation interface are discussed on [this section of our wiki](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/The-annotation-interface). However, for this project we are annotating exclusively one kind of feature, i.e. labels. This initial focus makes it redundant to categorise each annotation as "label", while it would be useful if we were also annotating entities and symbols.
@@ -140,7 +141,7 @@ Each annotation should have at least two tags.
 * d. otherText: if it does not belong to any of the previous categories.
 
 2. Type of feature: the second tag should tell us something about the kind of feature that has been annotated. 
-<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/tags_examples02" align="left" width="250">We have identified five macro categories, and we are in the process of gathering more data in order to refine our minimal taxonomy.
+<img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/GuidelinesImages/tags_examples02.png" align="left" width="250">We have identified five macro categories, and we are in the process of gathering more data in order to refine our minimal taxonomy.
 
 * a. area: for all county names, district names, cities, towns and hamlets. In general, this is the appropriate tag for any kind of administrative division.
 * b. street: for all street and road names, but also squares, courtyards, crescents or, basically, anything that could be used as an address.
