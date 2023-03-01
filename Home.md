@@ -1,5 +1,10 @@
 # Welcome
-to the Machines Reading Maps Tutorials and Wikis! We have developed digital tools for the detection and semantic enrichment of text on maps, and you are very welcome to use them. If you find any mistake in these tutorials, or if you had a question and you couldn't find an answer in the documentation, please get in touch with us by emailing v.vitale@sheffield.ac.uk or contacting us on Twitter @readingmaps.
+to the Machines Reading Maps Tutorials and Wiki! We have developed digital tools for the detection and semantic enrichment of text on maps, and you are very welcome to use them. 
+
+If you find any mistake in these tutorials, or if you had a question and you couldn't find an answer in the documentation, please get in touch with us by emailing v.vitale@sheffield.ac.uk or by [opening an issue](https://github.com/machines-reading-maps/Tutorials-Newsletters/issues) in this repository.
+
+# Table of Contents
+
 
 # About the Wiki
 This wiki has been prepared as a complement to the Machines Reading Maps annotation tasks and events. Its main aim is to introduce our new semantic annotation platform that combines features of the manual image annotation tool Recogito, originally developed by Rainer Simon for [Pelagios](https://pelagios.org/), with mapKurator, an automatic map text spotting tool developed by Yao-Yi Chiang, Zekun Li, and Jina Kim at the University of Minnesota.
