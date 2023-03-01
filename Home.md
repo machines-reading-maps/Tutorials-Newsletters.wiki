@@ -3,21 +3,18 @@ to the Machines Reading Maps Tutorials and Wiki! We have developed digital tools
 
 If you find any mistake in these tutorials, or if you had a question and you couldn't find an answer in the documentation, please get in touch with us by emailing v.vitale@sheffield.ac.uk or by [opening an issue](https://github.com/machines-reading-maps/Tutorials-Newsletters/issues) in this repository.
 
-# Table of Contents
-- About
-- Integrated Recogito + mapKurator Tutorials
-- Tutorials for Specific Events
-- Map Text Annotation Guidelines
-
-
-# About the Wiki
 This wiki has been prepared as a complement to Machines Reading Maps annotation tasks and events. 
 
-Its main aim is to introduce our new semantic annotation platform that combines features of the manual image annotation tool Recogito, originally developed by Rainer Simon for [Pelagios](https://pelagios.org/), with mapKurator, an automatic map text spotting tool developed by Yao-Yi Chiang, Zekun Li, and Jina Kim at the University of Minnesota.
+Its main aim is to introduce our semantic annotation platform that combines features of the manual image annotation tool Recogito, originally developed by Rainer Simon for [Pelagios](https://pelagios.org/), with mapKurator, an automatic map text spotting tool developed by Yao-Yi Chiang, Zekun Li, and Jina Kim at the University of Minnesota.
 
 The wiki highlights basic information in the main section, but also offers extra material for those who are interested in exploring the tools further. For some of the features of Recogito that were already part of its main, public instance at pelagios.recogito.org, we have pointed to existing resources.
 
 Another core objective of this wiki is to document our map annotation practices. These reflect the choices we have made in annotating gold standard data for evaluating mapKurator performance.
+
+# Table of Contents
+- Integrated Recogito + mapKurator Tutorials
+- Tutorials for Specific Events
+- Map Text Annotation Guidelines
 
 # Integrated Recogito + mapKurator Tutorials
 This version of Recogito enables two types of annotation: manual and automatic. The two approaches are complementary and can be used as stand alone or in combination. If you are interested in manual annotation only, you can read the tutorial Manual annotation with Recogito. If you want to perform a preliminary automatic annotation and then verify and enrich it manually, you can read the tutorial Automatic annotation with mapKurator and Recogito.
@@ -26,8 +23,14 @@ This version of Recogito enables two types of annotation: manual and automatic. 
 <img src="https://github.com/machines-reading-maps/Tutorials-Newsletters/blob/main/TutorialsImages/graph.jpg" width="500"/>
 <p/>
 
-1. [Manual annotation with Recogito](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Manual-Annotation-with-Recogito)
-2. [Automatic annotation with mapKurator and Recogito](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Automatic-annotation-with-mapKurator)
+## Manual annotation
+[Tutorial]](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Manual-Annotation-with-Recogito) on how to annotate scanned maps using bespoke Recogito interface created for Machines Reading Maps.
+
+## Automatic annotation
+
+[Tutorial](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Automatic-annotation-with-mapKurator) on how to use the advanced features of the integrated Recogito + mapKurator to enable "automatic annotation" of scanned maps.
+
+Using mapKurator within Recogito can speed up the process of manual annotation for certain kinds of maps. Please note that performance of mapKurator will vary widely depending on the features of the digitized map image (coloration, background texture, language of text on map, font/script of text, image resolution, etc).
 
 # Tutorials for Specific Events
 * [Edinburgh Transcription Project (National Library of Scotland)](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Edinburgh-Map-Transcription-Event:-Annotation-Guidelines-for-the-Public)
