@@ -4,6 +4,7 @@ to the Machines Reading Maps Tutorials and Wiki! We have developed digital tools
 If you find any mistake in these tutorials, or if you had a question and you couldn't find an answer in the documentation, please get in touch with us by emailing v.vitale@sheffield.ac.uk or by [opening an issue](https://github.com/machines-reading-maps/Tutorials-Newsletters/issues) in this repository.
 
 # Table of Contents
+[TOC]
 
 
 # About the Wiki
