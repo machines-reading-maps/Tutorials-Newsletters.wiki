@@ -26,4 +26,4 @@ We document the process for the creation of Gold Standard (GS) data, extended to
 
 Some of the criteria are specific for the creation of gold standard data for the evaluation of mapKurator computer vision and entity linking models. Combining the concerns of humanistic and machine learning research, these guidelines ensure that map annotations are captured in a way that is useful for computational research in multiple domains. Researchers simply interested in deep annotation of few maps for other research purposes (for example, where evaluation of inferred data is not an issue) don't necessarily need to adhere to these guidelines.
 
-[Annotating for the Gold Standard](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Annotating-for-the-Gold-Standard)
+[Annotating for the Gold Standard](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Map-Text-Annotation-Guidelines)
