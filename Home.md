@@ -24,11 +24,11 @@ This version of Recogito enables two types of annotation: manual and automatic. 
 <p/>
 
 ## Manual annotation
-[Tutorial]](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Manual-Annotation-with-Recogito) on how to annotate scanned maps using bespoke Recogito interface created for Machines Reading Maps.
+- [Tutorial](https://github.com/machines-reading-maps/Tutorials-Newletters/wiki/Manual-Annotation-with-Recogito) on how to annotate scanned maps using bespoke Recogito interface created for Machines Reading Maps.
 
 ## Automatic annotation
 
-[Tutorial](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Automatic-annotation-with-mapKurator) on how to use the advanced features of the integrated Recogito + mapKurator to enable "automatic annotation" of scanned maps.
+- [Tutorial](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Automatic-annotation-with-mapKurator) on how to use the advanced features of the integrated Recogito + mapKurator to enable "automatic annotation" of scanned maps.
 
 Using mapKurator within Recogito can speed up the process of manual annotation for certain kinds of maps. Please note that performance of mapKurator will vary widely depending on the features of the digitized map image (coloration, background texture, language of text on map, font/script of text, image resolution, etc).
 
@@ -40,4 +40,4 @@ We document the process for the creation of Gold Standard (GS) data, extended to
 
 Some of the criteria are specific for the creation of gold standard data for the evaluation of mapKurator computer vision and entity linking models. Combining the concerns of humanistic and machine learning research, these guidelines ensure that map annotations are captured in a way that is useful for computational research in multiple domains. Researchers simply interested in deep annotation of few maps for other research purposes (for example, where evaluation of inferred data is not an issue) don't necessarily need to adhere to these guidelines.
 
-[Annotating for the Gold Standard](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Map-Text-Annotation-Guidelines)
+- [Annotating for the Gold Standard](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki/Map-Text-Annotation-Guidelines)
