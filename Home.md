@@ -12,9 +12,9 @@ The wiki highlights basic information in the main section, but also offers extra
 Another core objective of this wiki is to document our map annotation practices. These reflect the choices we have made in annotating gold standard data for evaluating mapKurator performance.
 
 # Table of Contents
-- Integrated Recogito + mapKurator Tutorials
-- Tutorials for Specific Events
-- Map Text Annotation Guidelines
+- [Integrated Recogito + mapKurator Tutorials](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki#integrated-recogito--mapkurator-tutorials)
+- [Tutorials for Specific Events](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki#tutorials-for-specific-events)
+- [Map Text Annotation Guidelines](https://github.com/machines-reading-maps/Tutorials-Newsletters/wiki#map-text-annotation-guidelines)
 
 # Integrated Recogito + mapKurator Tutorials
 This version of Recogito enables two types of annotation: manual and automatic. The two approaches are complementary and can be used as stand alone or in combination. If you are interested in manual annotation only, you can read the tutorial Manual annotation with Recogito. If you want to perform a preliminary automatic annotation and then verify and enrich it manually, you can read the tutorial Automatic annotation with mapKurator and Recogito.
